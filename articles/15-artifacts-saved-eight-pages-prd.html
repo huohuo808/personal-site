@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>右边窗口直接跑出页面的那晚，我少写了八页需求文档 · 高焱</title>
+<meta name="description" content="2024 年 6 月 20 日晚上，Anthropic 刚发布 Claude 3.5 Sonnet 和那个叫 Artifacts 的右侧实时预览窗，不到一天，朋友圈、抖音和小红书就…">
+<meta property="og:title" content="右边窗口直接跑出页面的那晚，我少写了八页需求文档 · 高焱">
+<meta property="og:description" content="2024 年 6 月 20 日晚上，Anthropic 刚发布 Claude 3.5 Sonnet 和那个叫 Artifacts 的右侧实时预览窗，不到一天，朋友圈、抖音和小红书就…">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#EEF0F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F1115'/%3E%3Crect x='30' y='12' width='4' height='40' rx='2' fill='%23FF5A1F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var d = document.documentElement; d.classList.add("js");
+    try { if (localStorage.getItem("gy-theme") === "dark") d.setAttribute("data-theme", "dark"); } catch (e) {}
+  })();
+</script>
+</head>
+<body class="sub-page">
+
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="返回首页">
+    <span class="brand-mark">GY</span>
+    <span class="brand-text">高焱</span>
+  </a>
+  <nav class="nav-links nav-static" aria-label="页面导航"><a href="../index.html#about">关于</a><a href="../index.html#projects">项目</a><a href="index.html" class="active">文章</a><a href="../index.html#contact">联系</a></nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</header>
+
+<main class="post-wrap">
+  <article class="post">
+    <a class="post-back" href="index.html">← 从不懂到懂 · AI 产品笔记</a>
+    <header class="post-header">
+      <p class="post-kicker">No.15 · 第二阶段 · 上手</p>
+      <h1>右边窗口直接跑出页面的那晚，我少写了八页需求文档</h1>
+      <p class="post-info">
+        <span>2024 年 06 月</span>
+        <span>热点评论</span>
+        <span>1311 字 · 约 3 分钟</span>
+      </p>
+    </header>
+    <nav class="post-toc" aria-label="本文目录"><b>本文目录</b><a href="#s1">少扯三天传话皮</a><a href="#s2">把脑子里的图变活</a><a href="#s3">谁真的省了力气</a></nav>
+    <div class="post-content">
+<p>2024 年 6 月 20 日晚上，Anthropic 刚发布 Claude 3.5 Sonnet 和那个叫 Artifacts 的右侧实时预览窗，不到一天，朋友圈、抖音和小红书就被各种十分钟搓出小游戏、交互网页的录屏刷屏了。</p>
+<p>评论区里最常见的一句话是前端程序员要失业了，还有不少非技术博主晒自己零基础做出背单词小工具的截图，底下跟着一排排求提示词的留言。</p>
+<h2 id="s1">少扯三天传话皮</h2>
+<p>以前每次刷到大家夸 AI 写代码多神，我扫两眼就划过去了。我虽然是南昌大学计算机科学与技术专业本科毕业，可 2018 年进公司干项目经理到现在整整六年，日常全在跑湖南的疾控和医院现场，早就不再碰生产代码，总觉得写代码那块跟产品经理关系不大。</p>
+<p>6 月 21 日周五晚上，我改变主意了。</p>
+<p>那晚我正对着一份写了一半的迭代需求发愁。星沙医院和周边几家参考试点流程的门诊反馈，希望在后台增加一个临期疫苗预警与库存筛选的小页面，按剩 30 天、60 天分颜色亮灯，还能按疫苗品种和厂家快速勾选导出。</p>
+<p>搁在以前，为了跟苏州总部的研发同事把这个交互说清楚，我得老老实实写七八页文字文档，画好几张静态线框图，标注哪几个筛选项联动、点哪一下弹出批号明细。即便写得再细，研发看完往往还是会理解偏一两处，等第一版测试包发过来，来回掰扯返工又是三天。</p>
+<p>那天晚上我索性打开新出的 Artifacts 窗口，用大白话把门诊护士想要的表头、临期变色规则和三个筛选条件敲了进去。来回改了四轮，不到二十五分钟，右边窗口里直接跑出一个能真点下拉框、真变红黄灯、真算汇总数字的交互页面。</p>
+<h2 id="s2">把脑子里的图变活</h2>
+<p>周六上午我跟总部产品和研发同事开了半小时线上对齐会，没翻那份写到一半的文字文档，直接共享屏幕把昨晚跑出来的那个单页扔上去，当着大家的面点了三下筛选按钮，又点开一行临期批号给他们看弹窗逻辑。</p>
+<p>研发同事盯着屏幕看了不到两分钟，直接指着右上角问了一句，同时勾两个厂家的时候下方汇总栏是合并算还是分列算。我当场敲了一句改完规则刷新给他看，半小时不到，整张页面的交互边界全敲死了。</p>
+<p>以前靠纯文字传话，双方脑子里想的是两张不同的图，非得等代码写完才发现对不上。尤其是基层门诊的预警页，护士关心的从来是多少天内标红、哪个按钮放在鼠标最顺手的位置，这些体感用八页文字写得再密，研发看了也只能靠猜。现在半小时就能把脑子里的规矩变成可点的实物，点两下就能一眼看出漏了哪个边界条件。</p>
+<h2 id="s3">谁真的省了力气</h2>
+<p>周六下午我又翻了一遍小红书和朋友圈。大家还在热火朝天地争论这个右侧小窗到底能不能替掉前端工程师，底下吵成一团。</p>
+<p>干过医疗信息化的人心里其实有数。我昨晚跑出来的那个单页原型，接不上疾控政务专网，过不了医院等保审计，也扛不住全省两千多个点位同时在线。真正进生产环境的正式代码，还得靠苏州总部的专业研发同事一行行写架构、做压测、守安全红线。</p>
+<p>普通人在小红书上晒的是十分钟替掉程序员，我在行业软件里真正拿走的用处要朴素得多。那个右侧小窗干不了正式开发，但它替我省掉了八页没人爱读的长篇需求文档，把产研之间最耗内耗的传话误差，压缩到了半小时屏幕前。</p>
+<p>以后再从湖南基层门诊跑完现场回来提界面迭代需求，我打算先用半小时搓出可点页面发给总部同事，确认完交互边界再补字段说明，比埋头敲大段文字痛快多了。</p>
+    </div>
+    <nav class="post-pager" aria-label="上一篇 / 下一篇"><a class="prev" href="14-api-price-war-vs-train-ticket.html"><span>← 上一篇</span><b>模型调用降到几厘钱，省不下驻场工程师半张高铁票</b></a><span></span></nav>
+  </article>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year">2026</span> 高焱</span>
+  <a class="muted" href="../index.html">返回首页 →</a>
+</footer>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script src="../assets/main.js"></script>
+</body>
+</html>

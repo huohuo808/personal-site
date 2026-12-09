@@ -23,7 +23,8 @@
   var data = cards.map(function (c) {
     return {
       label: c.getAttribute("data-label"), sub: c.getAttribute("data-sub"),
-      from: +c.getAttribute("data-from"), to: +c.getAttribute("data-to"), unit: c.getAttribute("data-unit")
+      from: +c.getAttribute("data-from"), to: +c.getAttribute("data-to"), unit: c.getAttribute("data-unit"),
+      dec: +(c.getAttribute("data-dec") || 0)
     };
   });
 
@@ -87,7 +88,7 @@
   }, { passive: false });
 
   /* ---------- 计数器 ---------- */
-  function fmt(v, unit) { return Math.round(v) + (unit === "%" ? "%" : " " + unit); }
+  function fmt(v, unit, dec) { return v.toFixed(dec || 0) + (unit === "%" ? "%" : " " + unit); }
   function setCrossing(i, progress) {
     var d = data[i], target = d.from + (d.to - d.from) * progress;
     if (i !== crossing) {
@@ -216,7 +217,7 @@
     if (cross >= 0) {
       var tgt = setCrossing(cross, crossP);
       shown += (tgt - shown) * Math.min(1, dt * 14);
-      badgeNum.textContent = fmt(shown, data[cross].unit);
+      badgeNum.textContent = fmt(shown, data[cross].unit, data[cross].dec);
     }
 
     drawFx(t, dt);

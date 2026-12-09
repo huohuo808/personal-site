@@ -1,17 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525">
-<defs></defs>
-<rect width="1200" height="525" fill="#F4F1EC"/>
-<rect x="100" y="70" width="520" height="380" rx="14" fill="#fff" stroke="#E2DCD0"/>
-<text x="140" y="110" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#1C1A17">关于剂次间隔调整的操作说明</text>
-<rect x="140" y="128" width="420" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="162" width="380" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="196" width="440" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="230" width="300" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="264" width="410" height="12" rx="6" fill="#FFB38D"/><rect x="140" y="298" width="360" height="12" rx="6" fill="#FFB38D"/><rect x="140" y="332" width="430" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="366" width="280" height="12" rx="6" fill="#D9D3C8"/><rect x="140" y="400" width="390" height="12" rx="6" fill="#D9D3C8"/>
-<path d="M590 262 h28 v58 h-28" fill="none" stroke="#FF5A1F" stroke-width="3"/>
-<text x="634" y="298" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" fill="#D9430F">两轮条款被揉成一句「通则」</text>
-<g transform="translate(860 190) rotate(-12)">
-<rect x="-120" y="-56" width="240" height="112" rx="14" fill="none" stroke="#D9430F" stroke-width="6"/>
-<text x="0" y="22" text-anchor="middle" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="64" fill="#D9430F">退 回</text>
+<defs><radialGradient id="glow" cx=".8" cy="-.1" r="1.1"><stop offset="0" stop-color="#D9B27C" stop-opacity=".16"/><stop offset=".7" stop-color="#D9B27C" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="525" fill="#0B0A09"/>
+<rect width="1200" height="525" fill="url(#glow)"/>
+<rect x="100" y="70" width="520" height="380" rx="14" fill="rgba(241,235,228,.05)" stroke="rgba(241,235,228,.14)"/>
+<text x="140" y="110" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#F1EBE4">关于剂次间隔调整的操作说明</text>
+<rect x="140" y="128" width="420" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="162" width="380" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="196" width="440" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="230" width="300" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="264" width="410" height="12" rx="6" fill="#D9B27C" opacity="0.75"/><rect x="140" y="298" width="360" height="12" rx="6" fill="#D9B27C" opacity="0.75"/><rect x="140" y="332" width="430" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="366" width="280" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/><rect x="140" y="400" width="390" height="12" rx="6" fill="rgba(241,235,228,.16)" opacity="1"/>
+<path d="M590 262 h28 v58 h-28" fill="none" stroke="#D9B27C" stroke-width="2"/>
+<text x="634" y="298" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" fill="#D9B27C">两轮条款被揉成一句「通则」</text>
+<g transform="translate(870 190) rotate(-12)">
+<rect x="-120" y="-56" width="240" height="112" rx="14" fill="none" stroke="#C48C86" stroke-width="4"/>
+<text x="0" y="22" text-anchor="middle" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="64" fill="#C48C86">退 回</text>
 </g>
-<text x="660" y="400" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(28,26,23,.55)">省 30 分钟，赔进去一整晚</text>
-<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(15,17,21,.5)" letter-spacing="2">NO.02 · 2022.12</text>
-<rect x="1110" y="460" width="34" height="5" rx="2.5" fill="#FF5A1F"/>
-<text x="1092" y="478" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#0F1115" opacity=".7">AI 产品笔记</text>
+<text x="660" y="400" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(241,235,228,.55)">省 30 分钟，赔进去一整晚</text>
+<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(241,235,228,.55)" letter-spacing="2">NO.02 · 2022.12</text>
+<rect x="1110" y="469" width="34" height="1.5" fill="#D9B27C"/>
+<text x="1092" y="478" text-anchor="end" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="20" fill="#F1EBE4" opacity=".75">AI 产品笔记</text>
 </svg>

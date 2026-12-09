@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525">
-<defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13212D"/><stop offset="1" stop-color="#0B141C"/></linearGradient></defs>
-<rect width="1200" height="525" fill="url(#g4)"/>
-<rect x="120" y="96" width="960" height="76" rx="38" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.2)"/>
-<circle cx="168" cy="134" r="14" fill="none" stroke="#E8EEF3" stroke-width="3"/>
-<line x1="178" y1="144" x2="190" y2="156" stroke="#E8EEF3" stroke-width="3" stroke-linecap="round"/>
-<text x="214" y="144" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#E8EEF3">连上搜索的对话助手，当众念财报</text>
-<rect x="120" y="210" width="960" height="200" rx="20" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.12)"/>
-<text x="160" y="262" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" fill="rgba(232,238,243,.7)">回答 · 每句都挂着来源角标</text>
-<text x="160" y="318" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#E8EEF3">今年季度毛利率<tspan font-family="Menlo, Consolas, PingFang SC, monospace" font-size="18" fill="#7FB2FF" dy="-12">[1]</tspan></text>
-<rect x="420" y="290" width="200" height="40" rx="10" fill="rgba(255,90,31,.18)" stroke="#FF5A1F"/>
-<text x="520" y="318" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#FFC9AE">去年同期的数</text>
-<text x="160" y="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#E8EEF3">同比结论<tspan font-family="Menlo, Consolas, PingFang SC, monospace" font-size="18" fill="#7FB2FF" dy="-12">[2]</tspan></text>
-<rect x="320" y="342" width="200" height="40" rx="10" fill="rgba(255,90,31,.18)" stroke="#FF5A1F"/>
-<text x="420" y="370" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#FFC9AE">原文没有</text>
-<text x="1040" y="340" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="40" fill="#FF7A45">有出处 ≠ 念对了</text>
-<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(242,243,245,.55)" letter-spacing="2">NO.04 · 2023.02</text>
-<rect x="1110" y="460" width="34" height="5" rx="2.5" fill="#FF5A1F"/>
-<text x="1092" y="478" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#F2F3F5" opacity=".7">AI 产品笔记</text>
+<defs><radialGradient id="glow" cx=".5" cy="-.1" r="1.1"><stop offset="0" stop-color="#D9B27C" stop-opacity=".14"/><stop offset=".7" stop-color="#D9B27C" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="525" fill="#0B0A09"/>
+<rect width="1200" height="525" fill="url(#glow)"/>
+<rect x="120" y="96" width="960" height="76" rx="38" fill="rgba(241,235,228,.05)" stroke="rgba(241,235,228,.14)"/>
+<circle cx="168" cy="134" r="14" fill="none" stroke="#F1EBE4" stroke-width="2.5"/>
+<line x1="178" y1="144" x2="190" y2="156" stroke="#F1EBE4" stroke-width="2.5" stroke-linecap="round"/>
+<text x="214" y="144" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#F1EBE4">连上搜索的对话助手，当众念财报</text>
+<rect x="120" y="210" width="960" height="200" rx="20" fill="rgba(241,235,228,.03)" stroke="rgba(241,235,228,.14)"/>
+<text x="160" y="262" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" fill="rgba(241,235,228,.55)">回答 · 每句都挂着来源角标</text>
+<text x="160" y="318" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#F1EBE4">今年季度毛利率<tspan font-family="Menlo, Consolas, PingFang SC, monospace" font-size="18" fill="#8FA4BC" dy="-12">[1]</tspan></text>
+<rect x="420" y="290" width="200" height="40" rx="10" fill="rgba(217,178,124,.16)" stroke="#D9B27C"/>
+<text x="520" y="318" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#D9B27C">去年同期的数</text>
+<text x="160" y="370" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="28" fill="#F1EBE4">同比结论<tspan font-family="Menlo, Consolas, PingFang SC, monospace" font-size="18" fill="#8FA4BC" dy="-12">[2]</tspan></text>
+<rect x="320" y="342" width="200" height="40" rx="10" fill="rgba(217,178,124,.16)" stroke="#D9B27C"/>
+<text x="420" y="370" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" fill="#D9B27C">原文没有</text>
+<text x="1040" y="340" text-anchor="end" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="42" fill="#D9B27C">有出处 ≠ 念对了</text>
+<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(241,235,228,.55)" letter-spacing="2">NO.04 · 2023.02</text>
+<rect x="1110" y="469" width="34" height="1.5" fill="#D9B27C"/>
+<text x="1092" y="478" text-anchor="end" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="20" fill="#F1EBE4" opacity=".75">AI 产品笔记</text>
 </svg>

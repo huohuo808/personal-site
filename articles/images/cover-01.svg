@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 525" width="1200" height="525">
-<defs></defs>
-<rect width="1200" height="525" fill="#0F1115"/>
-<text x="56" y="92" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(242,243,245,.55)">2022.12 · 第一次打开对话框，问了三件事</text><rect x="56" y="140" width="1088" height="74" rx="18" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)"/>
-<text x="92" y="187" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(242,243,245,.45)">Q1</text>
-<text x="150" y="187" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F2F3F5">把五条升级提示整理成正式通知</text>
-<rect x="1054" y="158" width="66" height="38" rx="19" fill="#6FD3A8"/>
-<text x="1087" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#0F1115">能用</text><rect x="56" y="236" width="1088" height="74" rx="18" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.12)"/>
-<text x="92" y="283" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(242,243,245,.45)">Q2</text>
-<text x="150" y="283" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F2F3F5">常规疫苗接种前的常见禁忌症</text>
-<rect x="1014" y="254" width="106" height="38" rx="19" fill="#6FD3A8"/>
-<text x="1067" y="280" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#0F1115">接近规范</text><rect x="56" y="332" width="1088" height="74" rx="18" fill="rgba(255,90,31,.14)" stroke="#FF5A1F"/>
-<text x="92" y="379" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(242,243,245,.45)">Q3</text>
-<text x="150" y="379" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F2F3F5">某类重点人群的序贯接种覆盖率</text>
-<rect x="894" y="350" width="226" height="38" rx="19" fill="#FF5A1F"/>
-<text x="1007" y="376" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#fff">编了个数，还编了出处</text>
-<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(242,243,245,.55)" letter-spacing="2">NO.01 · 2022.12</text>
-<rect x="1110" y="460" width="34" height="5" rx="2.5" fill="#FF5A1F"/>
-<text x="1092" y="478" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#F2F3F5" opacity=".7">AI 产品笔记</text>
+<defs><radialGradient id="glow" cx=".22" cy="-.1" r="1.1"><stop offset="0" stop-color="#D9B27C" stop-opacity=".18"/><stop offset=".7" stop-color="#D9B27C" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="525" fill="#0B0A09"/>
+<rect width="1200" height="525" fill="url(#glow)"/>
+<text x="56" y="92" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(241,235,228,.55)">2022.12 · 第一次打开对话框，问了三件事</text><rect x="56" y="140" width="1088" height="74" rx="18" fill="rgba(241,235,228,.05)" stroke="rgba(241,235,228,.14)"/>
+<text x="92" y="187" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(241,235,228,.55)">Q1</text>
+<text x="150" y="187" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F1EBE4">把五条升级提示整理成正式通知</text>
+<rect x="1054" y="158" width="66" height="38" rx="19" fill="rgba(143,198,160,.16)"/>
+<text x="1087" y="184" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#8FC6A0">能用</text><rect x="56" y="236" width="1088" height="74" rx="18" fill="rgba(241,235,228,.05)" stroke="rgba(241,235,228,.14)"/>
+<text x="92" y="283" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(241,235,228,.55)">Q2</text>
+<text x="150" y="283" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F1EBE4">常规疫苗接种前的常见禁忌症</text>
+<rect x="1014" y="254" width="106" height="38" rx="19" fill="rgba(143,198,160,.16)"/>
+<text x="1067" y="280" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#8FC6A0">接近规范</text><rect x="56" y="332" width="1088" height="74" rx="18" fill="rgba(217,178,124,.16)" stroke="#D9B27C"/>
+<text x="92" y="379" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="22" fill="rgba(241,235,228,.55)">Q3</text>
+<text x="150" y="379" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="30" fill="#F1EBE4">某类重点人群的序贯接种覆盖率</text>
+<rect x="894" y="350" width="226" height="38" rx="19" fill="#D9B27C"/>
+<text x="1007" y="376" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#1b1410">编了个数，还编了出处</text>
+<text x="56" y="478" font-family="Menlo, Consolas, PingFang SC, monospace" font-size="20" fill="rgba(241,235,228,.55)" letter-spacing="2">NO.01 · 2022.12</text>
+<rect x="1110" y="469" width="34" height="1.5" fill="#D9B27C"/>
+<text x="1092" y="478" text-anchor="end" font-family="Songti SC, STSong, Noto Serif SC, serif" font-size="20" fill="#F1EBE4" opacity=".75">AI 产品笔记</text>
 </svg>

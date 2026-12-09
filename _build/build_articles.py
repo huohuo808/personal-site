@@ -125,30 +125,14 @@ def md_to_html(text, no=""):
     return "\n".join(out), h2s, lead or ""
 
 
-THEME_SCRIPT = """<script>
-  (function () {
-    var d = document.documentElement; d.classList.add("js");
-    try { if (localStorage.getItem("gy-theme") === "dark") d.setAttribute("data-theme", "dark"); } catch (e) {}
-  })();
-</script>"""
-
 FAVICON = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' "
-    "height='64' rx='18' fill='%230F1115'/%3E%3Crect x='30' y='12' width='4' height='40' rx='2' fill='%23FF5A1F'/%3E%3C/svg%3E"
+    "height='64' rx='18' fill='%23050505'/%3E%3Crect x='30' y='12' width='4' height='40' rx='2' fill='%23D9B27C'/%3E%3C/svg%3E"
 )
 
 
 def page(title, desc, body, active):
-    act = ' class="active"'
-    nav = "".join(
-        f'<a href="{href}"{act if key == active else ""}>{label}</a>'
-        for key, href, label in [
-            ("home", "../index.html#about", "关于"),
-            ("projects", "../index.html#projects", "项目"),
-            ("articles", "index.html", "文章"),
-            ("contact", "../index.html#contact", "联系"),
-        ]
-    )
+    """文章页外壳：与首页「作品长廊」同一套深色视觉（assets/article.css）。"""
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -159,27 +143,29 @@ def page(title, desc, body, active):
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="article">
-<meta name="theme-color" content="#EEF0F2">
+<meta name="theme-color" content="#050505">
 <link rel="icon" href="{FAVICON}">
-<link rel="stylesheet" href="../assets/style.css">
-{THEME_SCRIPT}
+<link rel="preload" href="../assets/fonts/bodonimoda-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/article.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body class="sub-page">
 
 <header class="nav" id="nav">
-  <a class="brand" href="../index.html" aria-label="返回首页">
-    <span class="brand-mark">GY</span>
-    <span class="brand-text">高焱</span>
-  </a>
-  <nav class="nav-links nav-static" aria-label="页面导航">{nav}</nav>
-  <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+  <a class="brand" href="../index.html" aria-label="回到作品长廊">高焱<small>AI 产品经理</small></a>
+  <div class="nav-r">
+    <a href="../index.html">作品长廊</a>
+    <a href="index.html" class="active">文章</a>
+    <i></i>
+    <a href="mailto:gy884353@gmail.com">写信给我</a>
+  </div>
 </header>
 
 {body}
 
 <footer class="footer">
-  <span>© <span id="year">2026</span> 高焱</span>
-  <a class="muted" href="../index.html">返回首页 →</a>
+  <span>© <span id="year">2026</span> 高焱 · AI 产品经理</span>
+  <a href="../index.html">回到作品长廊 →</a>
 </footer>
 <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
 <script src="../assets/main.js"></script>

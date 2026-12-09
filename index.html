@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>高焱 · AI 产品经理</title>
-<meta name="description" content="高焱，AI 产品经理。8 年行业经验：在瑞幸负责门店选址与开店工程方向的 AI 产品，此前 6 年在医疗政务领域落地大模型问数智能体，准确率 72%→91%。">
+<meta name="description" content="高焱，AI 产品经理。9 年产品经验，覆盖连锁零售与公共卫生信息化：在瑞幸数字化中台做门店营运与企微私域方向的 AI 产品，此前 6 年做省级免疫规划系统与大模型问数试点。">
 <meta property="og:title" content="高焱 · AI 产品经理">
-<meta property="og:description" content="AI 选址 · 开店进度预警 · 大模型问数智能体 · 新产品 3→87 家医院规模化">
+<meta property="og:description" content="经营异动归因 · 社群舆情风控 · 补货预测 · 网格选址 · 大模型问数 72%→91%">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#EEF0F2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F1115'/%3E%3Crect x='30' y='12' width='4' height='40' rx='2' fill='%23FF5A1F'/%3E%3C/svg%3E">
@@ -46,11 +46,11 @@
   <section class="hero-stage" aria-label="个人简介">
     <div class="hero-copy">
       <div>
-        <p class="eyebrow"><span class="status-dot"></span>求职意向 · AI 产品经理 / 产品经理</p>
-        <h1 class="hero-title">把大模型落地成<br><em>可执行、可验收的产品。</em></h1>
+        <p class="eyebrow"><span class="status-dot"></span>求职意向 · AI 产品经理 · 随时到岗</p>
+        <h1 class="hero-title">把大模型放进生产环境，<br><em>稳定、可控、算得清账。</em></h1>
       </div>
       <div class="hero-side">
-        <p class="hero-sub">我是高焱，有 8 年行业经验。2025 年起在瑞幸咖啡负责门店选址与开店工程方向的 AI 产品<span class="long">；此前 6 年在医疗政务领域，主导大模型问数智能体和 AI 疫苗储发机器人的区域落地</span>。</p>
+        <p class="hero-sub">我是高焱，9 年产品经验，横跨连锁零售与公共卫生信息化。近 3 年在瑞幸咖啡数字化中台做门店营运与企微私域方向的 AI 产品<span class="long">；此前 6 年做省级免疫规划系统的交付、口径治理和大模型问数试点</span>。</p>
         <div class="hero-cta">
           <a class="btn btn-hot" href="#projects">看代表项目 <span aria-hidden="true">→</span></a>
           <a class="text-link" href="#writing">读我的文章</a>
@@ -60,209 +60,240 @@
 
     <div class="belt" id="belt" aria-hidden="true">
       <div class="codes" id="codes">
-<div class="code"><pre class="src"># 免疫规划智能体 · 需求要点
+<div class="code"><pre class="src"># 经营异动自动归因 · 需求要点
 
-问题：口径一变就要后台取数，
-      等 1–2 个工作日，口径还不统一
+问题：门店异动靠人工跨表排查
+      早会前要花 1.5–2 小时
 
-场景：走访 12 家单位 · 访谈 30+ 人
-      梳理 40+ 个高频取数场景
-      优先级 = 使用频次 × 业务价值
+口径：统一 12 个核心分公司
+      销售与营运指标口径
 
-口径：统一接种率等指标算法
-      模型识别问题，按口径计算
-      结果可复核
+流程：规则识别异动门店
+  → 汇总 杯量 / 短保断货 / 天气
+         商圈活动 / 客诉标签
+  → 内网大模型生成归因摘要
+  → 关键数值 正则 + 源数据回填校验
+  → 企微卡片定时推送
+
+闭环：一键早会简报 / 下发待办
+      一线纠错反馈
+
+结果：排查 1.5–2 小时 → 10 分钟内</pre><pre class="meta">&lt;!-- 数值一致率 99%+ --&gt;
+&lt;!-- 摘要采纳率 约 82% --&gt;
+&lt;!-- 覆盖 80+ 营运负责人 --&gt;</pre></div>
+<div class="code"><pre class="src"># 社群舆情风控 · 方案要点
+
+前提：会话存档 · 入群知情授权
+
+判别：两阶段，兼顾成本与准确
+  1) 高危词 + 正则  毫秒级初筛
+  2) 命中 → 内网轻量模型语义判断
+
+处置：
+  L1 食安异物 / 维权
+     → 暂停本群营销任务
+     → 5 分钟内派单专席客服
+     → 下发门店核查工单
+  L2 履约异常 → 客服工单
+  L3 口味反馈 → 评价分析池
+
+取舍：以防漏报为优先</pre><pre class="meta">&lt;!-- 召回率 93%+ --&gt;
+&lt;!-- 精确率 约 81% --&gt;
+&lt;!-- 首次响应 15 分钟内 --&gt;</pre></div>
+<div class="code"><pre class="src"># 短保原料补货预测 · 需求要点
+
+特征：天气 / 节假日 / 商圈属性
+      大促波峰 / 安全库存规则
+
+拆解：饮品 BOM → 鲜奶、轻乳基底
+      等短保原料
+
+约束：店长改单设上限
+      异常原因回传
+
+前提：核心原料不断货率保持稳定
+
+试点：2 个分公司 · 600+ 自营门店
+
+结果：MAPE 18.6% → 17.1%
+      期满报损率 −0.4 个百分点</pre><pre class="meta">&lt;!-- 年减少报损 约 50 万元 --&gt;
+&lt;!-- 与算法团队共建 --&gt;
+&lt;!-- 2024 – 2025 --&gt;</pre></div>
+<div class="code"><pre class="src"># LBS 网格化辅助选址 · 方案要点
+
+数据：领券定位 / 核销距离
+      外卖收货地址
+      → 脱敏后按 500 米网格聚合
+
+缺口：领券多、核销少
+      外卖多、无自提
+
+叠加：商圈属性 / 竞品密度
+      分时段客群结构
+
+输出：候选点位评分
+      店型推荐 快取店 / 悠享店
+      大模型按统一模板生成评估简报
+
+规模：2 个扩张城市 · 60+ 点位</pre><pre class="meta">&lt;!-- 初筛 3–5 天 → 1 天内 --&gt;
+&lt;!-- 首月日均杯量 约 +9% --&gt;
+&lt;!-- 对比同城同期新店均值 --&gt;</pre></div>
+<div class="code"><pre class="src"># 免疫规划问数 · 试点要点
+
+底座：前期治理的指标语义层
+      40+ 高频指标口径已统一
+
+问数：意图槽位解析
+      + 语义层映射查询
+
+检索：RAG · 说明书与法规
+      原文条款溯源 / 未命中拒答
 
 评测：300+ 条一线真实问法
-  - 意图理解
-  - 指标口径   ← 主要原因
-  - 跨业务关联
+      按错误类型分类调优
 
-安全：按行政区分级授权
-      个人信息脱敏展示
+安全：省 / 市 / 区县分级授权
+      受种者隐私脱敏
 
 结果：准确率 72% → 91%
-      临时统计 1–2 天 → 分钟级</pre><pre class="meta">&lt;!-- 湖南区域需求负责人 --&gt;
-&lt;!-- 2023.07 – 2024.12 --&gt;
-&lt;!-- 2026.11 产品正式发布 --&gt;</pre></div>
-<div class="code"><pre class="src"># AI 选址助手 · 需求要点
-
-目标：别开错店
-      别让新店抢自家老店的生意
-
-数据：以自有门店经营数据为核心
-      不做外采数据大屏
-
-预测：营业额范围
-      + 哪些因素加分、哪些减分
-
-分流：密集区评估对自家门店的分流
-      影响过大 → 必须人工复核
-
-审批：低风险 → 快速通过
-      高风险 → 区域 + 评审会两道关
-      数据不全 → 一律不放行
-
-校准：开业 1 / 3 / 6 / 12 个月
-      用真实营业额回校预测
-
-指标：新店开业一年营业效率达标率
-      中途关闭的店 = 未达标</pre><pre class="meta">&lt;!-- 需求评审 17 条，含 7 条硬伤 --&gt;
-&lt;!-- 可判定的验收标准 20 条 --&gt;
-&lt;!-- 原型测试发现 10 个问题 --&gt;</pre></div>
-<div class="code"><pre class="src"># 开店工程进度预警 · 需求要点
-
-链路：设计 → 报批 → 施工
-      → 水电燃气验收 → 设备进场 → 交付
-
-推算：按环节先后关系自动算出
-      预计开业日 / 最要紧环节 / 余地
-      进度一更新就重算
-
-预警：4 条规则，每条说明原因
-      同一问题只报一次
-
-闭环：预警 → 整改任务
-      → 负责人 + 期限
-      超时自动升级给上级
-
-合规：施工许可 / 消防 / 食品经营许可
-      不齐 → 锁住「可开业」
-
-指标：按时开业率
-      以首次批准的开业日为准</pre><pre class="meta">&lt;!-- 需求评审 12 条，全部解决 --&gt;
-&lt;!-- 原型测试发现 9 个问题 --&gt;
-&lt;!-- 2025.10 – 2026.12 --&gt;</pre></div>
+      临时取数 1–2 天 → 分钟级</pre><pre class="meta">&lt;!-- Qwen-14B 内网私有化 --&gt;
+&lt;!-- 2023.09 – 2023.12 --&gt;
+&lt;!-- 评测基线获总部研发采纳 --&gt;</pre></div>
 <div class="code"><pre class="src"># 疫苗 AI 储发机器人 · 试点方案
 
-现场：登记 → 取苗 → 核对 → 接种
-      动线观察 + 耗时记录
-
-痛点：容易取错苗
-      冰箱频繁开门，影响冷链
-      人工盘点耗时
-
 新流程：
-  - 自动匹配疫苗
-  - 近效期先出
-  - 扫码核验
+  预检登记
+  → 近效期优先出库匹配
+  → CRV 冷链机器人抓取传苗
+  → 扫码核验
 
-兜底：设备故障 / 断网 / 缺苗
-      → 切回人工流程
+兜底：断网 / 卡苗 / 缺苗 / 回苗
+      → 切回人工发苗
 
-驻场：收集 40+ 条问题与需求
-      沉淀标准化实施方案
+驻场：推进 40+ 项 HIS 与
+      免疫系统对接需求
 
-结果：单人接种 约 2 分钟 → 30 秒内</pre><pre class="meta">&lt;!-- 湖南首家 AI 储发门诊 --&gt;
-&lt;!-- 2023.01 – 2023.06 --&gt;
-&lt;!-- 试点期零出错 --&gt;</pre></div>
-<div class="code"><pre class="src"># 电子询问诊系统 · 推广方案
-
-首发：全国首次落地
-      先在 3 家不同规模医院试用
-
-流程：指纹 + 拍照，无纸化告知
-      单人次确认 3 分钟 → 1 分钟内
-
-推广：试点 → 标杆 → 批量复制
-      湖南 87 家医院上线
-
-# 新冠疫苗接种系统保障
-
-上线：全省 2000+ 单位分批上线
-保障：7×24 小时，零重大故障
-规模：支撑 5000 万+ 剂次</pre><pre class="meta">&lt;!-- 项目营收 237 万 / 3200 万 --&gt;
-&lt;!-- 获湖南省卫健委表彰 --&gt;
-&lt;!-- 2018.09 – 2022.12 --&gt;</pre></div>
+结果：取苗核对 约 2 分钟 → 30 秒内
+      日终盘点 人工 40 分钟 → 实时</pre><pre class="meta">&lt;!-- 湖南首家 AI 储发门诊 --&gt;
+&lt;!-- 2023.04 长沙县星沙医院 --&gt;
+&lt;!-- 试点期发苗零差错 --&gt;</pre></div>
       </div>
 
       <div class="cards" id="cards">
-        <!-- 1 · 免疫规划智能体 -->
-        <div class="card c-agent" data-label="测试集准确率" data-from="72" data-to="91" data-unit="%" data-sub="+19 个点">
+        <!-- 1 · 经营异动归因 -->
+        <div class="card c-attr" data-label="早会前排查时间" data-from="120" data-to="10" data-unit="分钟" data-sub="原 1.5–2 小时">
           <div class="k-nav">
-            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg>免疫规划智能体</span>
-            <span class="k-menu"><span class="on">问数</span><span>知识问答</span><span>评测</span></span>
+            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>经营异动归因</span>
+            <span class="k-menu"><span>异动</span><span class="on">简报</span><span>待办</span></span>
+          </div>
+          <div class="msg">
+            <div class="msg-head"><span>07:30 · 早会简报</span><span class="k-kicker">示意</span></div>
+            <h4>昨日异动门店 3 家</h4>
+            <div class="msg-row"><b>A 店</b><em class="dn">杯量 −18%</em><span>短保断货</span><span>降雨</span></div>
+            <div class="msg-row"><b>B 店</b><em class="up">杯量 +26%</em><span>商圈活动</span></div>
+            <div class="msg-row"><b>C 店</b><em class="dn">客诉 ↑</em><span>出杯慢</span></div>
+            <div class="msg-check">✓ 关键数值已回填源数据校验</div>
+            <div class="msg-btns"><span class="on">生成早会简报</span><span>下发待办</span><span>纠错</span></div>
+          </div>
+          <ol class="flow">
+            <li>规则识别异动门店</li>
+            <li>汇总多源信息</li>
+            <li class="hot">大模型生成归因</li>
+            <li>数值回填校验</li>
+            <li>企微卡片推送</li>
+          </ol>
+        </div>
+
+        <!-- 2 · 社群舆情风控 -->
+        <div class="card c-risk" data-label="高危舆情召回率" data-from="0" data-to="93" data-unit="%" data-sub="精确率约 81%">
+          <div class="k-nav">
+            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>社群舆情风控</span>
+            <span class="k-menu"><span class="on">巡检</span><span>工单</span><span>归类</span></span>
+          </div>
+          <div class="chat">
+            <div class="bub l1"><p>今天的拿铁里喝出一根头发……</p><span>L1 食安异物</span></div>
+            <div class="bub l2"><p>外卖下单 50 分钟了还没到</p><span>L2 履约异常</span></div>
+            <div class="bub l3"><p>新品有点太甜了，少糖还是甜</p><span>L3 口味反馈</span></div>
+          </div>
+          <div class="act">
+            <div class="k-kicker">L1 自动处置 · 示意</div>
+            <div><i>✓</i>暂停本群待发营销任务</div>
+            <div><i>✓</i>5 分钟内派单专席客服</div>
+            <div><i>✓</i>下发门店核查工单</div>
+          </div>
+          <span class="k-pill stage2">正则毫秒级初筛 → 内网轻量模型语义判断</span>
+        </div>
+
+        <!-- 3 · 短保补货预测 -->
+        <div class="card c-fcst" data-label="年减少报损成本" data-from="0" data-to="50" data-unit="万元" data-sub="2 个试点分公司">
+          <div class="k-nav">
+            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 3h8l-1 4v13a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V7L8 3z"/><path d="M9 12h6"/></svg>短保补货预测</span>
+            <span class="k-menu"><span class="on">预测</span><span>改单</span><span>报损</span></span>
+          </div>
+          <div class="head"><div class="k-kicker">鲜奶 · 预测 vs 实际 · 示意</div><h4>某试点门店 · 近 14 天</h4></div>
+          <svg class="line" viewBox="0 0 400 150" preserveAspectRatio="none">
+            <path class="band" d="M0 92 L29 80 L57 70 L86 84 L114 60 L143 52 L171 74 L200 88 L229 70 L257 58 L286 34 L314 30 L343 64 L371 76 L400 70 L400 102 L371 108 L343 96 L314 62 L286 66 L257 90 L229 102 L200 120 L171 106 L143 84 L114 92 L86 116 L57 102 L29 112 L0 124 Z"/>
+            <path class="pred" d="M0 108 L29 96 L57 86 L86 100 L114 76 L143 68 L171 90 L200 104 L229 86 L257 74 L286 50 L314 46 L343 80 L371 92 L400 86"/>
+            <path class="real" d="M0 112 L29 92 L57 90 L86 96 L114 72 L143 74 L171 86 L200 110 L229 82 L257 78 L286 42 L314 50 L343 84 L371 88 L400 90"/>
+          </svg>
+          <div class="legend"><span><i class="p"></i>预测</span><span><i class="r"></i>实际</span><span>大促 / 降温特征已纳入</span></div>
+          <div class="stats">
+            <div><span>日均预测偏差 MAPE</span><b>18.6% → 17.1%</b></div>
+            <div><span>期满报损率</span><b>−0.4 pp</b></div>
+            <div><span>店长改单</span><b>设上限 · 原因回传</b></div>
+          </div>
+        </div>
+
+        <!-- 4 · 网格选址 -->
+        <div class="card c-grid" data-label="试点新店首月日均杯量" data-from="0" data-to="9" data-unit="%" data-sub="对比同城同期新店">
+          <div class="k-nav">
+            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>网格化辅助选址</span>
+            <span class="k-menu"><span class="on">网格</span><span>点位</span><span>简报</span></span>
+          </div>
+          <div class="heat" data-heat="14x8"></div>
+          <span class="gap-box"><em>领券多 · 核销少</em></span>
+          <span class="pin"></span>
+          <div class="panel">
+            <div class="k-kicker">候选点位 · 示意</div>
+            <div class="rev">快取店<small>推荐店型</small></div>
+            <div class="factors">
+              <div><em>+</em><i style="width:88%"></i><span>需求缺口</span></div>
+              <div><em>+</em><i style="width:62%"></i><span>早高峰客群</span></div>
+              <div class="neg"><em>−</em><i style="width:40%"></i><span>竞品密度</span></div>
+            </div>
+          </div>
+          <span class="k-pill risk">500 米网格 · 数据已脱敏</span>
+        </div>
+
+        <!-- 5 · 免疫规划问数 -->
+        <div class="card c-agent" data-label="问数测试集准确率" data-from="72" data-to="91" data-unit="%" data-sub="+19 个点">
+          <div class="k-nav">
+            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.4A8 8 0 1 1 21 12z"/></svg>免疫规划问数</span>
+            <span class="k-menu"><span class="on">问数</span><span>法规检索</span><span>评测</span></span>
           </div>
           <div class="ask">今年前三季度各县区百白破及时接种率</div>
           <div class="ans">
-            <div class="tags"><span>2026.01–09</span><span>全市 8 个县区</span><span>百白破</span><span>剔除流动未满 3 月</span><span>口径 v3</span></div>
+            <div class="tags"><span>2023.01–09</span><span>全市 8 个县区</span><span>百白破</span><span>剔除流动未满 3 月</span><span>口径 v3</span></div>
             <div class="chart"><i style="height:86%"><b>96.1</b></i><i style="height:82%"><b>94.8</b></i><i style="height:88%"><b>96.9</b></i><i class="low" style="height:58%"><b>88.2</b></i><i style="height:80%"><b>94.1</b></i><i style="height:84%"><b>95.3</b></i><i style="height:78%"><b>93.6</b></i><i style="height:83%"><b>95.0</b></i></div>
             <div class="foot"><span>示意数据 · 按统一口径计算</span><a>口径说明 ↗</a></div>
           </div>
         </div>
 
-        <!-- 2 · AI 选址助手 -->
-        <div class="card c-site" data-label="需求评审意见，全部解决" data-from="0" data-to="17" data-unit="条" data-sub="含 7 条硬伤">
-          <div class="k-nav">
-            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>AI 选址助手</span>
-            <span class="k-menu"><span>铺位</span><span class="on">评估</span><span>审批</span></span>
-          </div>
-          <span class="dot" style="left:22%;top:38%"></span><span class="dot" style="left:71%;top:30%"></span><span class="dot" style="left:80%;top:62%"></span><span class="dot" style="left:40%;top:70%"></span><span class="dot" style="left:47%;top:26%"></span>
-          <span class="ring"></span><span class="cand"></span>
-          <div class="panel">
-            <div class="k-kicker">候选铺位 · 示意</div>
-            <div class="rev">18–22<small>万 / 月</small></div>
-            <div class="k-kicker" style="opacity:.55">预估营业额范围</div>
-            <div class="factors">
-              <div><em>+</em><i style="width:86%"></i><span>写字楼人流</span></div>
-              <div><em>+</em><i style="width:58%"></i><span>地铁出口近</span></div>
-              <div class="neg"><em>−</em><i style="width:52%"></i><span>租金偏高</span></div>
-              <div class="neg"><em>−</em><i style="width:34%"></i><span>分流自家店</span></div>
-            </div>
-          </div>
-          <span class="k-pill risk">高风险 · 需区域 + 评审会</span>
-        </div>
-
-        <!-- 3 · 开店工程进度预警 -->
-        <div class="card c-build" data-label="原型测试发现问题" data-from="0" data-to="9" data-unit="个" data-sub="评审 12 条全解决">
-          <div class="k-nav">
-            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-6 7 6v11M10 21v-5h4v5"/></svg>开店工程</span>
-            <span class="k-menu"><span class="on">进度</span><span>预警</span><span>任务</span></span>
-          </div>
-          <div class="head"><div class="k-kicker">示意门店 · 预计开业还剩 4 天余地</div><h4>某商圈新店 · 工程进度</h4></div>
-          <div class="gantt">
-            <div class="row"><span>设计</span><span class="track"><i class="done" style="left:0;width:16%"></i></span></div>
-            <div class="row"><span>报批</span><span class="track"><i class="done" style="left:14%;width:20%"></i></span></div>
-            <div class="row"><span>施工</span><span class="track"><i style="left:30%;width:34%"></i></span></div>
-            <div class="row"><span>水电燃气验收</span><span class="track"><i class="late" style="left:58%;width:16%"></i></span></div>
-            <div class="row"><span>设备进场</span><span class="track"><i style="left:72%;width:12%;opacity:.35"></i></span></div>
-            <div class="row"><span>交付开业</span><span class="track"><i style="left:84%;width:9%;opacity:.35"></i></span></div>
-          </div>
-          <span class="today"></span>
-          <div class="alert"><b>预警</b><span>燃气验收未排期 → 已生成整改任务，指派负责人，2 天内未处理自动升级</span></div>
-          <span class="k-pill lock">可开业：已锁定</span>
-        </div>
-
-        <!-- 4 · 疫苗 AI 储发机器人 -->
-        <div class="card c-crv" data-label="单人接种耗时" data-from="120" data-to="30" data-unit="秒" data-sub="原约 2 分钟">
+        <!-- 6 · 疫苗 AI 储发机器人 -->
+        <div class="card c-crv" data-label="单人次取苗核对" data-from="120" data-to="30" data-unit="秒" data-sub="原约 2 分钟">
           <div class="k-nav">
             <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/></svg>AI 储发机器人</span>
-            <span class="k-menu"><span class="on">派苗</span><span>盘点</span><span>冷链</span></span>
+            <span class="k-menu"><span class="on">派苗</span><span>盘点</span><span>兜底</span></span>
           </div>
           <div class="big">30<small>秒内</small></div>
-          <div class="sub">单人接种耗时 · <s>原约 2 分钟</s></div>
+          <div class="sub">单人次取苗核对 · <s>原约 2 分钟</s></div>
           <div class="list">
-            <div><span>试点期差错</span><b>0</b></div>
-            <div><span>库存盘点</span><b>全自动</b></div>
-            <div><span>冷链温度监控</span><b>无断点</b></div>
-            <div><span>湖南首个试点</span><b>2023</b></div>
+            <div><span>试点期发苗差错</span><b>0</b></div>
+            <div><span>日终盘点</span><b>40 分钟 → 实时</b></div>
+            <div><span>人工兜底场景</span><b>断网 · 卡苗 · 缺苗 · 回苗</b></div>
+            <div><span>湖南首家试点</span><b>2023.04</b></div>
           </div>
-          <span class="k-pill pill">获长沙县政府官网报道</span>
-        </div>
-
-        <!-- 5 · 规模化 -->
-        <div class="card c-scale" data-label="上线医院" data-from="3" data-to="87" data-unit="家" data-sub="营收 237 万">
-          <div class="k-nav">
-            <span class="k-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>区域规模化</span>
-            <span class="k-menu"><span>试点</span><span class="on">推广</span><span>保障</span></span>
-          </div>
-          <div class="dots" id="hospitalDots"></div>
-          <div class="title">3 → 87 家<em>从首发试点到全省铺开</em></div>
-          <div class="spec">
-            <div><span>单人次告知确认</span><b>3 分钟 → 1 分钟内</b></div>
-            <div><span>新冠接种系统保障</span><b>2000+ 单位</b></div>
-            <div><span>支撑接种</span><b>5000 万+ 剂次</b></div>
-          </div>
+          <span class="k-pill pill">获省级媒体报道</span>
         </div>
       </div>
 
@@ -271,8 +302,8 @@
 
     <div class="scan" aria-hidden="true"><b></b><i></i></div>
     <div class="badge" aria-hidden="true">
-      <span class="badge-label" id="badgeLabel">测试集准确率</span>
-      <span class="badge-pill"><span class="badge-num" id="badgeNum">72%</span><span class="badge-sub" id="badgeSub">+19 个点</span></span>
+      <span class="badge-label" id="badgeLabel">早会前排查时间</span>
+      <span class="badge-pill"><span class="badge-num" id="badgeNum">120 分钟</span><span class="badge-sub" id="badgeSub">原 1.5–2 小时</span></span>
     </div>
     <div class="belt-caption" aria-hidden="true">
       <span class="l">← 写成可验收的需求</span>
@@ -288,42 +319,41 @@
       <h2>关于我</h2>
     </div>
     <dl class="stat-strip reveal">
-      <div><dt>72%→<b>91%</b></dt><dd>问数智能体测试集准确率</dd></div>
-      <div><dt>3→<b>87</b> 家</dt><dd>新产品从试点到规模化</dd></div>
-      <div><dt><b>5000</b> 万+</dt><dd>剂次接种保障，零重大故障</dd></div>
-      <div><dt><b>8</b> 年</dt><dd>零售 + 医疗政务行业经验</dd></div>
+      <div><dt>2h→<b>10</b>min</dt><dd>营运负责人早会前排查时间</dd></div>
+      <div><dt><b>82</b>%</dt><dd>一线对 AI 归因摘要的采纳率</dd></div>
+      <div><dt><b>320</b> 个</dt><dd>门店企微群完成多轮灰度</dd></div>
+      <div><dt>72%→<b>91%</b></dt><dd>大模型问数测试集准确率</dd></div>
     </dl>
+
     <div class="about-grid">
       <div class="about-card reveal">
-        <p class="about-lead">我擅长把业务现场的痛点，拆成可执行、可验收的产品需求。</p>
-        <p>
-          我长期在一线对接政府主管部门、机构管理者和操作人员，
-          来到瑞幸后又深入连锁门店的拓展与工程团队。我习惯先把现场流程摸清楚，再决定 AI 该放在哪个环节。
-        </p>
-        <p>
-          做 AI 产品时，我坚持<b>AI 只给建议，关键决定由人拍板，法定审批一步不省</b>，
-          并且只用<b>不能「做手脚」的指标</b>来衡量效果。
-        </p>
+        <p class="about-lead">我关心的不是模型多聪明，而是它放进门店和门诊之后，出错时会不会伤到人。</p>
+        <p>前 6 年我在湖南的疾控机房和接种门诊里做系统交付，从 3 家试点医院推到 87 家，扛过全省 2000 多家单位、5000 万剂次的新冠接种保障。后 3 年在瑞幸，把大模型接进 3 万余家门店的营运和私域链路。</p>
+        <p>所以我做方案的第一步，是<b>先划清规则、预测算法和大模型各自管哪一段</b>，再给模型配上<b>数值校验、人工兜底和熔断</b>。能用 SQL 自己看数，也能把业务问题翻译成算法团队接得住的需求。</p>
       </div>
-      <div class="about-skills reveal">
-        <h3>能力与证据</h3>
-        <ul class="skill-list">
-          <li><span>测试集构建与错误归因</span><i>300+ 条 · 72%→91%</i></li>
-          <li><span>需求文档与验收标准</span><i>20 条可判定标准</i></li>
-          <li><span>预测类产品的人机分工</span><i>分级审批</i></li>
-          <li><span>指标体系与效果评估</span><i>防虚高口径</i></li>
-          <li><span>试点设计与规模化推广</span><i>3 → 87 家医院</i></li>
-          <li><span>数据合规与权限设计</span><i>分级授权 · 脱敏</i></li>
-        </ul>
-        <h3 class="tools-title">常用工具</h3>
-        <div class="tool-tags">
-          <span>Claude Code（可交互原型）</span>
-          <span>Claude / ChatGPT / DeepSeek</span>
-          <span>ProcessOn / Visio</span>
-          <span>Excel</span>
-          <span>SQL（基础查询）</span>
+
+      <figure class="viz about-viz reveal" aria-label="示意图：规则、预测算法、大模型与人工的分工">
+        <figcaption class="viz-title">我做 AI 方案的分工图</figcaption>
+        <div class="stack">
+          <div class="layer l-rule"><b>规则</b><span>高危词、正则、口径、阈值</span><em>确定、毫秒级</em></div>
+          <div class="layer l-algo"><b>预测算法</b><span>补货、选址、价格弹性</span><em>可量化、可回测</em></div>
+          <div class="layer l-llm"><b>大模型</b><span>归因摘要、语义判别、口语归类</span><em>只做它擅长的那段</em></div>
+          <div class="layer l-guard"><b>校验 · 兜底 · 熔断</b><span>数值回填核对、拒识、人工接管</span><em>出错也不伤业务</em></div>
         </div>
-      </div>
+        <p class="viz-note">从上往下，越靠下越接近一线人员看到的结果</p>
+      </figure>
+    </div>
+
+    <div class="skills-row reveal">
+      <div class="skill-chip"><b>评测集与 Badcase 迭代</b><span>300+ 问数题 · 500+ 标注</span></div>
+      <div class="skill-chip"><b>指标口径治理</b><span>40+ 指标 · 12 个分公司</span></div>
+      <div class="skill-chip"><b>效果与推理成本取舍</b><span>两阶段判别 · 复用 14B</span></div>
+      <div class="skill-chip"><b>AB 与同城对照灰度</b><span>补贴 −5.8%</span></div>
+      <div class="skill-chip"><b>数据合规与权限</b><span>分级授权 · 脱敏 · 知情授权</span></div>
+      <div class="skill-chip"><b>试点到规模化</b><span>3 → 87 家医院</span></div>
+    </div>
+    <div class="tool-tags reveal">
+      <span>SQL 独立分析</span><span>Qwen2.5 · 内网私有化</span><span>RAG</span><span>动态 Few-shot · JSON 输出</span><span>企微 SCRM</span><span>Claude Code 可交互原型</span><span>Excel</span><span>ProcessOn</span>
     </div>
   </section>
 
@@ -332,115 +362,212 @@
     <div class="section-head reveal">
       <span class="section-no">02 · 项目</span>
       <h2>代表项目</h2>
-      <p class="section-desc">每个项目都写清三件事：解决什么问题、我做了什么、结果怎样。</p>
+      <p class="section-desc">先看图和结果，想了解细节再点开「具体做法」。图中界面为示意，数字来自真实项目。</p>
     </div>
 
-    <div class="proj-grid">
+    <nav class="case-index reveal" aria-label="项目目录">
+      <a href="#case-ops"><i>A</i>门店 AI 营运诊断</a>
+      <a href="#case-group"><i>B</i>企微社群 AI 运营</a>
+      <a href="#case-ask"><i>C</i>口径治理与大模型问数</a>
+      <a href="#case-crv"><i>D</i>疫苗 AI 储发机器人</a>
+      <a href="#case-scale"><i>E</i>省级核心系统交付</a>
+    </nav>
 
-      <article class="proj-card proj-feature reveal">
-        <div class="proj-top">
-          <span class="proj-tag">AI 预测 · 决策辅助</span>
-          <span class="proj-meta">瑞幸咖啡 · 产品负责人 · 2025.06 – 2026.12</span>
+    <!-- A · 门店 AI 营运诊断 -->
+    <article class="case reveal" id="case-ops">
+      <header class="case-head">
+        <div class="case-top"><span class="case-letter">A</span><span class="proj-tag">大模型 + 预测算法</span><span class="proj-meta">瑞幸咖啡 · 数字化中台 · 2024.02 – 2025.09，后续持续迭代</span></div>
+        <h3>门店 AI 营运诊断与决策系统</h3>
+        <p class="case-lead">门店异动靠人跨表排查、短保原料配货偏差大、新品测款反馈慢、选址靠经验。我把它拆成四个能力：<b>归因、预测、测款诊断、选址评估</b>。</p>
+      </header>
+
+      <figure class="viz viz-flow" aria-label="经营异动归因的工作流">
+        <figcaption class="viz-title">经营异动归因 · 工作流</figcaption>
+        <ol class="flow-row">
+          <li><span class="fi">01</span><b>规则识别</b><small>异动门店</small></li>
+          <li><span class="fi">02</span><b>多源汇总</b><small>杯量 · 断货 · 天气 · 商圈 · 客诉</small></li>
+          <li class="is-llm"><span class="fi">03</span><b>大模型归因</b><small>内网 Qwen2.5-32B</small></li>
+          <li class="is-guard"><span class="fi">04</span><b>数值校验</b><small>正则 + 源数据回填</small></li>
+          <li><span class="fi">05</span><b>企微推送</b><small>简报 · 待办 · 纠错</small></li>
+        </ol>
+        <div class="flow-loop"><span>一线纠错反馈 → 回到规则与提示</span></div>
+      </figure>
+
+      <div class="mods">
+        <div class="mod">
+          <h4>经营异动自动归因</h4>
+          <div class="ba" aria-label="早会前排查时间对比">
+            <div class="ba-row"><span>以前</span><i style="--w:100%"></i><b>1.5–2 小时</b></div>
+            <div class="ba-row now"><span>现在</span><i style="--w:9%"></i><b>10 分钟内</b></div>
+          </div>
+          <dl class="kpis"><div><dt>99%+</dt><dd>抽检数值一致率</dd></div><div><dt>≈82%</dt><dd>摘要采纳率</dd></div><div><dt>80+</dt><dd>营运负责人在用</dd></div></dl>
         </div>
-        <h3>AI 选址助手</h3>
-        <p class="proj-problem">
-          门店扩张快，但老店生意承压。选址的重点从「多找铺位」变成「别开错店、别让新店抢自家老店的生意」。
-          原来主要靠拓展经理凭经验判断，结果难以复盘。
-        </p>
+        <div class="mod">
+          <h4>短保原料补货预测</h4>
+          <div class="ba" aria-label="日均预测偏差 MAPE 对比">
+            <div class="ba-row"><span>MAPE 前</span><i style="--w:93%"></i><b>18.6%</b></div>
+            <div class="ba-row now"><span>MAPE 后</span><i style="--w:85.5%"></i><b>17.1%</b></div>
+          </div>
+          <dl class="kpis"><div><dt>≈50 万</dt><dd>年减少报损</dd></div><div><dt>−0.4pp</dt><dd>期满报损率</dd></div><div><dt>600+</dt><dd>试点自营门店</dd></div></dl>
+        </div>
+        <div class="mod">
+          <h4>新品测款诊断</h4>
+          <div class="cadence" aria-label="测款复盘节奏：每周一次变为每天">
+            <div class="cad-row"><span>以前</span><span class="days"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span><b>每周人工汇总</b></div>
+            <div class="cad-row now"><span>现在</span><span class="days"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>T+1 自动输出</b></div>
+          </div>
+          <dl class="kpis"><div><dt>30+</dt><dd>区域测款饮品</dd></div><div><dt>2 类信号</dt><dd>交易数据 + 社群槽点标签</dd></div></dl>
+        </div>
+        <div class="mod">
+          <h4>LBS 网格化辅助选址</h4>
+          <div class="mini-heat" data-heat="16x5" aria-label="示意：500 米网格需求热力"></div>
+          <dl class="kpis"><div><dt>≈+9%</dt><dd>新店首月日均杯量</dd></div><div><dt>≤1 天</dt><dd>点位初筛，原 3–5 天</dd></div><div><dt>60+</dt><dd>点位评估</dd></div></dl>
+        </div>
+      </div>
+
+      <details class="case-more">
+        <summary>具体做法</summary>
         <ul class="proj-did">
-          <li>调研国内外 20 多家选址工具和同行做法，逐条核实行业流传的「AI 选址」数据；确定以公司自有门店经营数据为核心，不做外采数据大屏</li>
-          <li>根据人流、租金、竞品等信息预估新店营业额范围，并说明哪些因素在加分、哪些在减分，让拓展经理看得懂、愿意用</li>
-          <li>在店铺密集区自动评估新店对周边自家门店的分流，影响过大的必须人工复核</li>
-          <li>设计分级审批：低风险铺位快速通过，高风险铺位要过区域和评审会两道关，数据不全一律不放行</li>
-          <li>开业 1/3/6/12 个月后用真实营业额校准预测，经营不好的店沉淀为反面样本；不使用能识别个人的位置数据</li>
-          <li>定下核心指标「新店开业一年营业效率达标率」，中途关闭的店也计为未达标，避免数据虚高</li>
+          <li><b>归因：</b>统一 12 个核心分公司的销售与营运指标口径；规则识别异动门店，汇总杯量波动、短保断货、天气节假日、商圈活动、客诉标签，交给内网部署的开源大模型（后升级至 Qwen2.5-32B）生成摘要；关键数值经正则与源数据回填校验后，通过企微卡片定时推送</li>
+          <li><b>补货：</b>与算法团队梳理天气、节假日、商圈属性、大促波峰等特征和安全库存规则，结合饮品 BOM 拆解到原料；设店长改单上限并建立异常原因回传。前提是核心原料不断货率保持稳定</li>
+          <li><b>测款：</b>整合区域「赛马」测款期的杯量、首周复购和大模型提炼的社群槽点标签，搭建新品诊断视图和异动提醒，支撑配方调整与扩区评估</li>
+          <li><b>选址：</b>领券定位、核销距离、外卖收货地址脱敏后按 500 米网格聚合，识别「领券多、核销少」「外卖多、无自提」的需求缺口；叠加商圈属性、竞品密度、分时段客群，给出点位评分和店型（快取店 / 悠享店）推荐，再由大模型按统一模板生成评估简报</li>
         </ul>
-        <div class="proj-results">
-          <div><b>17 条</b><span>需求评审意见全部解决（含 7 条硬伤）</span></div>
-          <div><b>20 条</b><span>可判定对错的验收标准，一期收窄为单城市、单店型试点</span></div>
-          <div><b>10 个</b><span>原型测试问题，含一个可绕过审批直接签约的漏洞</span></div>
-        </div>
-        <p class="proj-note">已交付可直接进入试点的需求文档、可操作原型和验收标准，并测算了投入产出与对外定价。</p>
-      </article>
+      </details>
+    </article>
 
-      <article class="proj-card reveal">
-        <div class="proj-top">
-          <span class="proj-tag">AI 预警 · 流程管控</span>
-          <span class="proj-meta">瑞幸咖啡 · 产品负责人 · 2025.10 – 2026.12</span>
+    <!-- B · 企微社群 AI -->
+    <article class="case reveal" id="case-group">
+      <header class="case-head">
+        <div class="case-top"><span class="case-letter">B</span><span class="proj-tag">风控 · 归类 · 策略</span><span class="proj-meta">瑞幸咖啡 · 数字化中台 · 2025.04 – 2026.11</span></div>
+        <h3>企微社群 AI 自动化运营体系</h3>
+        <p class="case-lead">门店群和测款群靠人工巡检，问题发现滞后；发券粗放，补贴偏高。从会话存档接入开始，做了<b>舆情风控、口碑归类、精细化发券</b>三件事，在 3 个核心城市 320 个门店群做了多轮同城对照灰度。</p>
+      </header>
+
+      <div class="case-split">
+        <figure class="viz viz-funnel" aria-label="两阶段舆情判别与三级处置">
+          <figcaption class="viz-title">两阶段判别 · 三级处置</figcaption>
+          <div class="fun-in">全部群消息<small>会话存档 · 入群知情授权</small></div>
+          <div class="fun-step s1"><b>① 高危词 + 正则</b><span>毫秒级初筛，成本几乎为零</span></div>
+          <div class="fun-step s2"><b>② 内网轻量模型</b><span>只判命中的那一小部分</span></div>
+          <div class="fun-out">
+            <div class="o1"><b>L1</b><span>食安异物 · 维权</span><small>暂停本群营销 · 5 分钟派单专席 · 门店核查</small></div>
+            <div class="o2"><b>L2</b><span>履约异常</span><small>自动转客服工单</small></div>
+            <div class="o3"><b>L3</b><span>口味反馈</span><small>汇入评价分析池</small></div>
+          </div>
+        </figure>
+
+        <div class="case-side">
+          <dl class="kpis big">
+            <div><dt>93%+</dt><dd>高危舆情召回率</dd></div>
+            <div><dt>≈81%</dt><dd>精确率，防漏报优先</dd></div>
+            <div><dt>≤15 分钟</dt><dd>专席客服首次响应</dd></div>
+          </dl>
+          <div class="mod flat">
+            <h4>口语评价归类</h4>
+            <div class="ba" aria-label="口味与槽点归类准确率对比">
+              <div class="ba-row"><span>起点</span><i style="--w:74%"></i><b>74.0%</b></div>
+              <div class="ba-row now"><span>优化后</span><i style="--w:88.6%"></i><b>88.6%</b></div>
+            </div>
+            <p class="mod-note">500+ 条真实群聊标注集；不做重度微调，复用内网 Qwen2.5-14B + 动态 Few-shot + JSON 输出，按周输出甜度、冰量、口感诊断。</p>
+          </div>
         </div>
-        <h3>开店工程进度预警</h3>
-        <p class="proj-problem">从签约到开业要经过设计、报批、施工、验收、设备进场等环节，任何一环卡住都会拖延开业。原来靠人盯、靠微信群催，问题常常到临开业才暴露。</p>
+      </div>
+
+      <figure class="viz viz-hours" aria-label="示意：社群分时段活跃度与发券窗口">
+        <figcaption class="viz-title">精细化发券 · 按分时活跃度和价格弹性选时机 <small>活跃度为示意</small></figcaption>
+        <div class="hours" data-hours="7,8,9,10,11,12,13,14,15,16,17,18,19,20,21" data-vals="30,82,90,48,40,46,38,70,78,72,44,36,32,28,20" data-hot="8,9,14,15,16"></div>
+        <dl class="kpis row4">
+          <div><dt>−5.8%</dt><dd>单杯券补贴成本</dd></div>
+          <div><dt>12.4%→13.5%</dt><dd>群发券 7 日核销率</dd></div>
+          <div><dt>≈3.5 万/月</dt><dd>320 个灰度群节省</dd></div>
+          <div><dt>稳中有升</dt><dd>会员全渠道日均杯量，退群率无异常</dd></div>
+        </dl>
+      </figure>
+
+      <details class="case-more">
+        <summary>具体做法</summary>
         <ul class="proj-did">
-          <li>梳理工程环节 4 个 AI 方向，选择价值最大的延期预警作为首发</li>
-          <li>建立环节先后关系，自动推算预计开业日、最要紧的环节和剩余余地，进度一更新就重算</li>
-          <li>预警自动转成整改任务，派给负责人并设定期限，超时自动升级给上级</li>
-          <li>施工许可、消防、食品经营许可不齐时，系统直接锁住「可开业」</li>
-          <li>以「按时开业率」为核心指标，统一按首次批准的开业日计算，防止改日期美化数据</li>
+          <li><b>风控：</b>基于会话存档（入群知情授权）和客户群触达规范设计方案；两阶段判别兼顾推理成本和识别准确度；L1 即时暂停该群 SCRM 待发营销任务并在 5 分钟内派单专席客服一对一安抚，同步下发门店核查工单</li>
+          <li><b>归类：</b>针对网络用语、反讽、多标签混杂等 Badcase 持续调标签边界，并增加拒识兜底；营销期标签频繁调整，所以选了 Few-shot 而不是微调</li>
+          <li><b>发券：</b>与算法团队结合社群生命周期、分时段活跃度（早咖 8–9 点、午后 14–16 点）和历史核销价格弹性，匹配发券时机、券面折扣和频次上限，在同城同店型 AB 实验中验证</li>
+          <li><b>扩群：</b>形成标准化扩群 SOP，供后续城市复制</li>
         </ul>
-        <div class="proj-results">
-          <div><b>4 条</b><span>预警规则，每条说明原因，同一问题只报一次</span></div>
-          <div><b>12 条</b><span>需求评审意见全部解决</span></div>
-          <div><b>9 个</b><span>原型测试问题并推动修改</span></div>
+      </details>
+    </article>
+
+    <!-- C · 口径治理与问数 -->
+    <article class="case reveal" id="case-ask">
+      <header class="case-head">
+        <div class="case-top"><span class="case-letter">C</span><span class="proj-tag">指标治理 → 大模型问数</span><span class="proj-meta">沈苏科技 · 高级产品经理 · 2022.01 – 2023.12</span></div>
+        <h3>先锁口径，再让大模型问数</h3>
+        <p class="case-lead">同一个「接种率」，省、市、县各有算法，临时取数要提单等 1–2 个工作日。我先花一年半统一口径，再在这层语义底座上做自然语言问数和法规检索。</p>
+      </header>
+
+      <div class="case-split">
+        <figure class="viz viz-steps" aria-label="从口径治理到问数的三个阶段">
+          <figcaption class="viz-title">三步走</figcaption>
+          <ol class="steps">
+            <li><span class="st-date">2022.01 – 2023.08</span><b>走访与口径统一</b><p>走访 12 家省、市、县疾控和基层门诊，推进平台化重构，统一应种 / 实种接种率、冷链库存周转等 <em>40+ 个高频指标</em></p></li>
+            <li><span class="st-date">2023.09</span><b>私有化部署 + 语义层</b><p>Qwen-14B 开源后推动内网部署，用「意图槽位解析 + 语义层映射查询」搭问数原型；RAG 做说明书与法规检索，支持条款溯源、未命中拒答</p></li>
+            <li><span class="st-date">2023.12</span><b>评测集分类调优</b><p>300+ 条一线真实问法建评测集，按错误类型逐类调优；落实分级授权与受种者隐私脱敏</p></li>
+          </ol>
+        </figure>
+        <div class="case-side">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 120 120" aria-label="问数准确率从 72% 到 91%">
+              <circle cx="60" cy="60" r="52" class="ring-bg"/>
+              <circle cx="60" cy="60" r="52" class="ring-new" style="--p:91;--c:326.73"/>
+              <circle cx="60" cy="60" r="40" class="ring-bg ring-in"/>
+              <circle cx="60" cy="60" r="40" class="ring-old ring-in" style="--p:72;--c:251.33"/>
+            </svg>
+            <div class="ring-text"><b>91%</b><span>问数准确率</span></div>
+          </div>
+          <div class="ring-key"><span><i></i>调优后 91%</span><span><i class="o"></i>起点 72%</span></div>
+          <dl class="kpis">
+            <div><dt>89%</dt><dd>条款检索准确率</dd></div>
+            <div><dt>天→分钟</dt><dd>临时取数变自助</dd></div>
+            <div><dt>40+</dt><dd>高频问数场景</dd></div>
+          </dl>
+          <p class="mod-note">评测基线被总部研发采纳。</p>
         </div>
+      </div>
+    </article>
+
+    <div class="case-pair">
+      <!-- D · CRV -->
+      <article class="case reveal" id="case-crv">
+        <header class="case-head">
+          <div class="case-top"><span class="case-letter">D</span><span class="proj-tag">AI 硬件 · 人机协同</span><span class="proj-meta">沈苏科技 · 2023.01 – 2023.06</span></div>
+          <h3>疫苗 AI 储发机器人试点</h3>
+        </header>
+        <figure class="viz viz-lane" aria-label="人机协同发苗流程与人工兜底">
+          <ol class="lane">
+            <li>预检登记</li><li>近效期优先匹配</li><li class="hot">机器人抓取传苗</li><li>扫码核验</li>
+          </ol>
+          <div class="lane-fallback"><span>断网 · 卡苗 · 缺苗 · 回苗</span><b>→ 切回人工发苗</b></div>
+        </figure>
+        <div class="ba">
+          <div class="ba-row"><span>取苗核对</span><i style="--w:100%"></i><b>约 2 分钟</b></div>
+          <div class="ba-row now"><span>试点后</span><i style="--w:25%"></i><b>30 秒内</b></div>
+        </div>
+        <dl class="kpis"><div><dt>0</dt><dd>试点期发苗差错</dd></div><div><dt>40 分钟→实时</dt><dd>日终盘点</dd></div><div><dt>40+</dt><dd>HIS 对接需求，驻场推进</dd></div></dl>
+        <p class="mod-note">2023 年 4 月在长沙县星沙医院落地，获省级媒体报道。</p>
       </article>
 
-      <article class="proj-card reveal">
-        <div class="proj-top">
-          <span class="proj-tag">大模型问数 · 知识问答</span>
-          <span class="proj-meta">沈苏科技 · 湖南区域需求负责人 · 2023.07 – 2024.12</span>
-        </div>
-        <h3>免疫规划智能体</h3>
-        <p class="proj-problem">疾控人员经常要统计接种率、疫苗库存等数据，原系统只有固定报表，口径一变就得找技术人员取数，周期长、口径不一。</p>
-        <ul class="proj-did">
-          <li>走访三级疾控与接种单位 12 家、访谈 30 多人，梳理 40 多个高频取数场景，按「使用频次 × 业务价值」确定首批试点</li>
-          <li>用一线真实问法建立 300 多条测试题，把错误分成意图理解、指标口径、跨业务关联三类，定位出口径不统一是主要原因</li>
-          <li>协同业务专家统一接种率等指标算法，模型识别问题、按统一口径计算，结果可复核</li>
-          <li>建设疫苗说明书与法规知识库，提出按行政区分级授权、个人信息脱敏等安全需求</li>
-        </ul>
-        <div class="proj-results">
-          <div><b>72%→91%</b><span>测试集准确率</span></div>
-          <div><b>天→分钟</b><span>临时统计从 1–2 个工作日变为自助完成</span></div>
-          <div><b>2026.11</b><span>产品正式发布，场景清单与口径说明成为核心功能需求基础</span></div>
-        </div>
+      <!-- E · 交付 -->
+      <article class="case reveal" id="case-scale">
+        <header class="case-head">
+          <div class="case-top"><span class="case-letter">E</span><span class="proj-tag">从 0 到 1 · 大规模交付</span><span class="proj-meta">沈苏科技 · 2017.12 – 2021.12</span></div>
+          <h3>省级核心系统交付与高并发保障</h3>
+        </header>
+        <figure class="viz viz-dots" aria-label="从 3 家试点医院扩展到 87 家">
+          <div class="dotgrid" data-dots="87" data-seed="3"></div>
+          <figcaption><b>3 → 87 家</b>电子询问诊系统从试点医院铺到全省医疗机构</figcaption>
+        </figure>
+        <dl class="kpis"><div><dt>3 分钟→1 分钟</dt><dd>知情确认，纸质转线上</dd></div><div><dt>237 万</dt><dd>区域营收</dd></div></dl>
+        <dl class="kpis"><div><dt>2000+</dt><dd>接种单位分批上线</dd></div><div><dt>5000 万+</dt><dd>剂次，零重大故障</dd></div><div><dt>表扬</dt><dd>湖南省卫健委通报</dd></div></dl>
       </article>
-
-      <article class="proj-card reveal">
-        <div class="proj-top">
-          <span class="proj-tag">AI 智能硬件</span>
-          <span class="proj-meta">沈苏科技 · 区域项目负责人 · 2023.01 – 2023.06</span>
-        </div>
-        <h3>疫苗 AI 储发机器人 · 湖南首个试点</h3>
-        <p class="proj-problem">门诊人工取苗容易取错，冰箱频繁开门影响冷链，人工盘点耗时长。</p>
-        <ul class="proj-did">
-          <li>参与试点选点，对「登记—取苗—核对—接种」全流程做动线和耗时观察，输出试点方案</li>
-          <li>设计新流程（自动匹配疫苗、近效期先出、扫码核验），并为设备故障、断网、缺苗制定人工兜底方案</li>
-          <li>上线后驻场收集 40 多条问题与需求，推动迭代，沉淀标准化实施方案作为推广样板</li>
-        </ul>
-        <div class="proj-results">
-          <div><b>2 分钟→30 秒</b><span>单人接种耗时</span></div>
-          <div><b>0</b><span>试点期出错，盘点全自动，冷链监控无断点</span></div>
-          <div><b>湖南首家</b><span>AI 管理疫苗储发的门诊，获长沙县政府官网报道</span></div>
-        </div>
-      </article>
-
-      <article class="proj-card reveal">
-        <div class="proj-top">
-          <span class="proj-tag">从 0 到 1 · 大规模交付</span>
-          <span class="proj-meta">沈苏科技 · 区域项目负责人 · 2018 – 2022</span>
-        </div>
-        <h3>早期项目</h3>
-        <div class="proj-sub">
-          <h4>电子询问诊系统及家长端 APP <small>2018.09 – 2020.12</small></h4>
-          <p>负责产品全国首次落地，设计「指纹 + 拍照」无纸化告知流程，单人次确认耗时从约 3 分钟缩短到 1 分钟以内。</p>
-          <div class="sub-results"><span><b>3→87 家</b>医院</span><span><b>237 万</b>项目营收</span></div>
-        </div>
-        <div class="proj-sub">
-          <h4>湖南省新冠疫苗接种系统保障 <small>2021.01 – 2022.12</small></h4>
-          <p>主导全省分批上线和 7×24 小时保障，零重大故障，获湖南省卫健委表彰。</p>
-          <div class="sub-results"><span><b>2000+</b>单位</span><span><b>5000 万+</b>剂次</span><span><b>3200 万</b>项目营收</span></div>
-        </div>
-      </article>
-
     </div>
   </section>
 
@@ -453,32 +580,44 @@
     </div>
     <div class="feature-posts">
       <a class="feature-post reveal" href="articles/09-four-piles-of-errors.html">
-        <span class="fp-meta"><b>深度长文</b>2023.11 · No.09</span>
-        <h3>别拿一个总准确率糊弄自己，先把错法拆成四堆</h3>
-        <p>连改 7 版提示词没用，把 18 道错题按死因拆成四堆后，一行提示词没改，答对数从 32 道升到 43 道。</p>
-        <span class="fp-go">阅读全文 →</span>
-      </a>
-      <a class="feature-post reveal" href="articles/13-full-score-demo-dies-in-two-weeks.html">
-        <span class="fp-meta"><b>深度长文</b>2024.04 · No.13</span>
-        <h3>为什么演示厅里拿满分的问答页，进门诊活不过两周</h3>
-        <p>会议室里的标准问句、三百字的长回复、没人维护的知识库，是问答产品在现场活不下去的三个原因。</p>
-        <span class="fp-go">阅读全文 →</span>
+        <img class="fp-cover" src="articles/images/cover-09.svg" alt="" loading="lazy" decoding="async">
+        <div class="fp-body">
+          <span class="fp-meta"><b>深度长文</b>2023.11 · No.09</span>
+          <h3>别拿一个总准确率糊弄自己，先把错法拆成四堆</h3>
+          <p>连改 7 版提示词没用；把 18 道错题按死因拆成四堆后，一行提示词没改，答对数从 32 升到 43。</p>
+          <span class="fp-go">阅读全文 →</span>
+        </div>
       </a>
       <a class="feature-post reveal" href="articles/05-gpt4-bar-exam-vs-fingerprint.html">
-        <span class="fp-meta"><b>深度长文</b>2023.03 · No.05</span>
-        <h3>GPT-4 考进律考前十，门诊大爷的手指还是按不准采集仪</h3>
-        <p>考场高分只解决动脑子的两成，剩下八成在异常兜底、断网退路和一线愿不愿意多点那一下。</p>
-        <span class="fp-go">阅读全文 →</span>
+        <img class="fp-cover" src="articles/images/cover-05.svg" alt="" loading="lazy" decoding="async">
+        <div class="fp-body">
+          <span class="fp-meta"><b>深度长文</b>2023.03 · No.05</span>
+          <h3>GPT-4 考进律考前十，门诊大爷的手指还是按不准采集仪</h3>
+          <p>考场高分只解决动脑子的两成，剩下八成在异常兜底、断网退路和一线愿不愿意多点那一下。</p>
+          <span class="fp-go">阅读全文 →</span>
+        </div>
       </a>
-      <a class="feature-post reveal" href="articles/15-artifacts-saved-eight-pages-prd.html">
-        <span class="fp-meta"><b>热点评论</b>2024.06 · No.15</span>
-        <h3>右边窗口直接跑出页面的那晚，我少写了八页需求文档</h3>
-        <p>用二十五分钟搓出可点的原型，半小时就和研发敲定交互边界，省掉了来回传话的三天。</p>
-        <span class="fp-go">阅读全文 →</span>
+      <a class="feature-post reveal" href="articles/02-returned-notice-draft.html">
+        <img class="fp-cover" src="articles/images/cover-02.svg" alt="" loading="lazy" decoding="async">
+        <div class="fp-body">
+          <span class="fp-meta"><b>深度长文</b>2022.12 · No.02</span>
+          <h3>一份被基层退回的通知草稿，治好了我的偷懒念头</h3>
+          <p>把两轮政策条款直接丢给对话框合并，读着通顺，却把新旧口径揉在了一起。</p>
+          <span class="fp-go">阅读全文 →</span>
+        </div>
+      </a>
+      <a class="feature-post reveal" href="articles/03-hundred-million-vs-table-header.html">
+        <img class="fp-cover" src="articles/images/cover-03.svg" alt="" loading="lazy" decoding="async">
+        <div class="fp-body">
+          <span class="fp-meta"><b>个人随想</b>2023.01 · No.03</span>
+          <h3>它攒够一亿用户那天，我在县疾控改了一下午报表表头</h3>
+          <p>两张表、两个列名、三遍填报说明、两个半小时：口径不统一，什么模型来了都白搭。</p>
+          <span class="fp-go">阅读全文 →</span>
+        </div>
       </a>
     </div>
     <div class="more-link reveal">
-      <a class="btn btn-ghost" href="articles/index.html">查看全部 10 篇 <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="articles/index.html">查看全部文章 <span aria-hidden="true">→</span></a>
     </div>
   </section>
 
@@ -488,21 +627,35 @@
       <span class="section-no">04 · 经历</span>
       <h2>经历</h2>
     </div>
+
+    <figure class="career reveal" aria-label="职业时间线 2017 至 2026">
+      <div class="career-scroll">
+        <div class="career-inner">
+          <div class="c-years"><span style="--x:0.93">2018</span><span style="--x:12.04">2019</span><span style="--x:23.15">2020</span><span style="--x:34.26">2021</span><span style="--x:45.37">2022</span><span style="--x:56.48">2023</span><span style="--x:67.59">2024</span><span style="--x:78.70">2025</span><span style="--x:89.81">2026</span></div>
+          <div class="c-row co"><i class="c-bar shensu" style="--l:0;--w:66.67"><b>沈苏科技 · 区域产品经理 → 高级产品经理</b></i><i class="c-bar luckin" style="--l:66.67;--w:32.4"><b>瑞幸咖啡 · AI 产品经理</b></i></div>
+          <div class="c-row"><i class="c-seg" style="--l:0;--w:44.44"><b>询问诊系统 3→87 家 · 新冠接种保障</b></i><i class="c-seg" style="--l:68.52;--w:17.59"><b>A 营运诊断</b></i></div>
+          <div class="c-row"><i class="c-seg" style="--l:45.37;--w:17.59"><b>C 口径治理</b></i><i class="c-seg" style="--l:81.48;--w:17.59"><b>B 企微社群</b></i></div>
+          <div class="c-row"><i class="c-seg hot" style="--l:56.48;--w:4.63"><b class="out">D 储发机器人</b></i></div>
+          <div class="c-row"><i class="c-seg hot" style="--l:63.89;--w:2.78"><b class="out">C 大模型问数</b></i></div>
+        </div>
+      </div>
+    </figure>
+
     <ol class="timeline">
       <li class="reveal">
-        <span class="tl-date">2025.06 – 2026.12</span>
+        <span class="tl-date">2023.12 – 2026.11</span>
         <div class="tl-body">
           <h3>瑞幸咖啡</h3>
-          <p class="tl-role">AI 产品负责人 · 门店选址与开店工程方向</p>
-          <p>负责「找铺位 → 签约 → 装修施工 → 开业」链路上的 AI 选址和开店进度预警两条产品线，涵盖调研、方案、需求文档、原型和测试。协同算法、数据、研发、拓展、工程、法务等团队，确立三条原则：AI 只给建议，关键决定由人拍板，法定审批一步不省。</p>
+          <p class="tl-role">AI 产品经理 · 数字化中台</p>
+          <p>面向全国 3 万余家门店，负责门店营运与企微私域方向的 AI 及数据策略产品：经营异动归因、社群舆情风控与口碑归类，以及与算法、拓展团队共同推进的补货预测、辅助选址和精细化发券。</p>
         </div>
       </li>
       <li class="reveal">
-        <span class="tl-date">2018.09 – 2024.12</span>
+        <span class="tl-date">2017.12 – 2023.12</span>
         <div class="tl-body">
           <h3>沈苏科技（苏州）股份有限公司</h3>
-          <p class="tl-role">项目经理 · 湖南区域负责人</p>
-          <p>免疫规划信息化头部企业，服务医疗机构 2.7 万+ 家。对接省、市、县三级主管部门和医院，收集需求并提报总部产品与研发团队；负责新产品（含 AI 产品）在湖南的试点、验证与推广，以及项目实施、验收回款和运维保障。</p>
+          <p class="tl-role">高级产品经理（2021.12 起）· 湖南区域产品经理</p>
+          <p>国内免疫规划信息化核心服务商，服务全国十余个省、2 万余家疾控中心与接种门诊。负责省级疾控及接种门诊核心系统的交付、指标口径治理与大模型应用试点。</p>
         </div>
       </li>
     </ol>
@@ -513,44 +666,50 @@
     <div class="section-head reveal">
       <span class="section-no">05 · 方法</span>
       <h2>我的产品方法</h2>
-      <p class="section-desc">这些做法都来自真实项目，下面写了它们分别在哪里用过。</p>
+      <p class="section-desc">每条都来自真实项目，下面标了用在哪里。</p>
     </div>
     <div class="method-grid">
       <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><rect x="2" y="4" width="22" height="40" rx="5"/><rect x="29" y="4" width="22" height="40" rx="5"/><rect class="h" x="56" y="4" width="22" height="40" rx="5"/></svg>
         <span class="method-no">A</span>
-        <h3>AI 只给建议，人来拍板</h3>
-        <p>预测再准也只是建议。高风险的决定要过人工审批，数据不全就不放行，法定审批一步不省。</p>
-        <span class="method-src">用于：AI 选址助手 · 开店进度预警</span>
+        <h3>先分工，再选模型</h3>
+        <p>规则管确定的事，预测算法管能回测的事，大模型只做语义和摘要。能用正则解决的，不调模型。</p>
+        <span class="method-src">用于：异动归因 · 舆情两阶段判别</span>
       </div>
       <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><rect x="2" y="8" width="44" height="32" rx="5"/><path class="h-s" d="M52 24l8 8 16-18"/></svg>
         <span class="method-no">B</span>
-        <h3>指标不能被「做手脚」</h3>
-        <p>中途关闭的店也算未达标，开业日统一按首次批准的日期计算。指标定得严，数据才不会虚高。</p>
-        <span class="method-src">用于：达标率 · 按时开业率</span>
+        <h3>数字不让模型自己说</h3>
+        <p>摘要里的关键数值，一律用正则抽出来、回源数据核对后再推送。一线看到的数，必须和报表对得上。</p>
+        <span class="method-src">用于：异动归因，数值一致率 99%+</span>
       </div>
       <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><rect x="2" y="6" width="34" height="10" rx="3"/><rect x="2" y="20" width="34" height="10" rx="3"/><rect x="2" y="34" width="34" height="10" rx="3"/><path class="h-s" d="M40 11h12v28H40M52 25h24"/></svg>
         <span class="method-no">C</span>
-        <h3>先给错误分类，再谈准确率</h3>
-        <p>只看平均分，团队不知道下一步修什么。把错误分成三类后，才定位到口径不统一是主要原因。</p>
-        <span class="method-src">用于：免疫规划智能体，72%→91%</span>
-      </div>
-      <div class="method-card reveal">
-        <span class="method-no">D</span>
         <h3>先锁口径，再问数</h3>
-        <p>同一个接种率，各地算法可能不同。先和业务专家统一口径，模型再按口径计算，结果才可复核。</p>
-        <span class="method-src">用于：免疫规划智能体</span>
+        <p>各地算法不统一时，模型答得再流畅也不可复核。先和业务专家把指标定死，模型只负责映射。</p>
+        <span class="method-src">用于：40+ 指标治理 → 问数 72%→91%</span>
       </div>
       <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><rect x="2" y="26" width="14" height="18" rx="3"/><rect x="21" y="18" width="14" height="26" rx="3"/><rect x="40" y="12" width="14" height="32" rx="3"/><rect class="h" x="59" y="4" width="14" height="40" rx="3"/></svg>
+        <span class="method-no">D</span>
+        <h3>评测集驱动，按错因拆 Badcase</h3>
+        <p>只看总准确率，团队不知道下一步修什么。按错误类型分堆，才知道该改底表、补规则还是调提示。</p>
+        <span class="method-src">用于：300+ 问数题 · 500+ 群聊标注</span>
+      </div>
+      <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><path d="M4 24h30"/><path class="h-s" d="M34 24l14-14M34 24l14 14"/><rect x="50" y="2" width="26" height="14" rx="4"/><rect class="h" x="50" y="32" width="26" height="14" rx="4"/></svg>
         <span class="method-no">E</span>
-        <h3>为异常情况设计兜底</h3>
-        <p>设备故障、断网、缺苗时都有人工流程接手，系统出问题也不影响门诊正常接种。</p>
-        <span class="method-src">用于：疫苗 AI 储发机器人</span>
+        <h3>每条 AI 链路都有退路</h3>
+        <p>出现高危事件先熔断营销，设备或网络出问题切回人工。AI 宕了，门店和门诊照常运转。</p>
+        <span class="method-src">用于：L1 熔断 · 储发机器人四类兜底</span>
       </div>
       <div class="method-card reveal">
+        <svg class="m-ico" viewBox="0 0 80 48" aria-hidden="true"><rect x="2" y="10" width="34" height="28" rx="5"/><rect class="h" x="44" y="10" width="34" height="28" rx="5"/><path d="M19 4v40M61 4v40" stroke-dasharray="3 3"/></svg>
         <span class="method-no">F</span>
-        <h3>先收窄试点，再规模化</h3>
-        <p>先在小范围跑通，验证可行再推广：3 家医院试点后推到 87 家，选址一期也收窄为单城市、单店型。</p>
-        <span class="method-src">用于：询问诊系统 · AI 选址助手</span>
+        <h3>用对照实验说话</h3>
+        <p>先小范围同城同店型对照灰度，同时盯住杯量和退群率这类护栏指标，确认没伤到别处再扩。</p>
+        <span class="method-src">用于：320 群灰度 · 补贴 −5.8%</span>
       </div>
     </div>
   </section>
@@ -560,7 +719,7 @@
     <div class="contact-box reveal">
       <span class="section-no">06 · 联系</span>
       <h2>聊聊下一个机会</h2>
-      <p>正在寻找 AI 产品经理 / 产品经理岗位，欢迎联系。</p>
+      <p>正在寻找 AI 产品经理岗位，已离职，随时到岗。欢迎联系。</p>
       <div class="contact-links">
         <a href="mailto:gy884353@gmail.com"><span aria-hidden="true">✉</span> gy884353@gmail.com</a>
         <button type="button" class="copy-btn" data-copy="gy884353@gmail.com">复制邮箱</button>

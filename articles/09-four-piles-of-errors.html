@@ -41,9 +41,20 @@
         <span>3002 字 · 约 8 分钟</span>
       </p>
     </header>
+    <img class="post-cover" src="images/cover-09.svg" alt="" width="1200" height="525" decoding="async">
     <nav class="post-toc" aria-label="本文目录"><b>本文目录</b><a href="#s1">七版提示词白改</a><a href="#s2">源头台账脏了</a><a href="#s3">业务规则没定死</a><a href="#s4">检索丢了表头</a><a href="#s5">模型顺嘴硬编</a><a href="#s6">开会换了种问法</a></nav>
     <div class="post-content">
 <p>2023 年 11 月下旬一个周五晚上，我和两位研发同事对着屏幕上一份标红的测试表发呆。整整 50 道从门诊和运维群里攒出来的真问题，新搭的文档问答小工具只答对了 32 道。</p>
+<figure class="fig">
+  <div class="fig-piles">
+    <div class="p1"><h4>源头台账脏了 <em>5 道</em></h4><p>新旧两版运维记录同时在库，处置顺序打架；底表漏了一位小数</p><span>归谁改：产品重洗底稿</span></div>
+    <div class="p2"><h4>业务规则没定死 <em>4 道</em></h4><p>拆零包装撞上近效期先出，谁先发只在老护士脑子里</p><span>归谁改：业务补成明文条款</span></div>
+    <div class="p3"><h4>检索丢了表头 <em>5 道</em></h4><p>跨页免疫程序表被按字数硬切，只召回下半截数字</p><span>归谁改：研发按章节和整表切分</span></div>
+    <div class="p4"><h4>模型顺嘴硬编 <em>4 道</em></h4><p>原文没提的替代方案自己补上，多嘴给出未授权的间隔</p><span>归谁改：拒答约束 + 降发散</span></div>
+  </div>
+  <div class="fig-bar"><span>答对数</span><div><i style="width:64%">32</i></div><div class="hot"><i style="width:86%">43</i></div><em>一行提示词没改，只修了前三堆</em></div>
+  <figcaption>示意图：按 2023 年 11 月白板上的四类错题归因重绘。前两堆占一半，真正属于模型的不到四分之一。</figcaption>
+</figure>
 <p>那阵子距 11 月 6 日 OpenAI 首届开发者大会刚好过去三周。大会上刚放出支持直接上传文件的知识检索接口和自定义助手，技术群里到处在传十分钟做出行业专家的教程，看截图只要把几份 PDF 拖进框里，机器就能对着文档对答如流。</p>
 <p>我手痒试了一把。我把公开的免疫程序说明、几款常见疫苗的说明书，还有我们在星沙医院 CRV 试点攒下来的 40 多条运维问答记录整理成一摞文档传了上去。</p>
 <p>传完文件那天我挺乐观。我觉得材料都是现成的白纸黑字，模型只要照着原文念就行，八九成的准确率肯定手到擒来。结果周五晚上拉出 50 道一线常问的问题一测，64% 的正确率直接把办公室里的气氛浇凉了。</p>
@@ -90,7 +101,7 @@
 <p>从 2023 年 11 月这次白板复盘之后，我在公司开会彻底换了种问法。以后不管谁拿着新搭的问答演示来汇报，开口报一个百分之七十还是百分之八十五的总准确率，我都不接话，先把白板笔递过去。</p>
 <p>我只问两句，错的那几十道题按死因拆成了哪几堆，里面有几堆该我们自己先改底表和规则。先把错法拆清楚，准确率才会真的往上走。</p>
     </div>
-    <nav class="post-pager" aria-label="上一篇 / 下一篇"><a class="prev" href="05-gpt4-bar-exam-vs-fingerprint.html"><span>← 上一篇</span><b>GPT-4 考进律考前十，门诊大爷的手指还是按不准采集仪</b></a><a class="next" href="11-sora-clinic-waiting-screen.html"><span>下一篇 →</span><b>Sora 刷屏的周末，客户问我能不能先做个宣教动画</b></a></nav>
+    <nav class="post-pager" aria-label="上一篇 / 下一篇"><a class="prev" href="05-gpt4-bar-exam-vs-fingerprint.html"><span>← 上一篇</span><b>GPT-4 考进律考前十，门诊大爷的手指还是按不准采集仪</b></a><span></span></nav>
   </article>
 </main>
 

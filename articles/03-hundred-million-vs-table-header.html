@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>它攒够一亿用户那天，我在县疾控改了一下午报表表头 · 高焱</title>
+<meta name="description" content="2023 年 1 月底春节刚过，瑞银那份说 ChatGPT 月活突破 1 亿的报告在手机屏上刷了一整天。那天下午我正坐在省内一个县疾控二楼的办公室里，陪业务员核一张库存和接种量的对…">
+<meta property="og:title" content="它攒够一亿用户那天，我在县疾控改了一下午报表表头 · 高焱">
+<meta property="og:description" content="2023 年 1 月底春节刚过，瑞银那份说 ChatGPT 月活突破 1 亿的报告在手机屏上刷了一整天。那天下午我正坐在省内一个县疾控二楼的办公室里，陪业务员核一张库存和接种量的对…">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#EEF0F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230F1115'/%3E%3Crect x='30' y='12' width='4' height='40' rx='2' fill='%23FF5A1F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var d = document.documentElement; d.classList.add("js");
+    try { if (localStorage.getItem("gy-theme") === "dark") d.setAttribute("data-theme", "dark"); } catch (e) {}
+  })();
+</script>
+</head>
+<body class="sub-page">
+
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html" aria-label="返回首页">
+    <span class="brand-mark">GY</span>
+    <span class="brand-text">高焱</span>
+  </a>
+  <nav class="nav-links nav-static" aria-label="页面导航"><a href="../index.html#about">关于</a><a href="../index.html#projects">项目</a><a href="index.html" class="active">文章</a><a href="../index.html#contact">联系</a></nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</header>
+
+<main class="post-wrap">
+  <article class="post">
+    <a class="post-back" href="index.html">← 从不懂到懂 · AI 产品笔记</a>
+    <header class="post-header">
+      <p class="post-kicker">No.03 · 第一阶段 · 看见</p>
+      <h1>它攒够一亿用户那天，我在县疾控改了一下午报表表头</h1>
+      <p class="post-info">
+        <span>2023 年 01 月</span>
+        <span>个人随想</span>
+        <span>1105 字 · 约 3 分钟</span>
+      </p>
+    </header>
+    <img class="post-cover" src="images/cover-03.svg" alt="" width="1200" height="525" decoding="async">
+    <nav class="post-toc" aria-label="本文目录"><b>本文目录</b><a href="#s1">断外网的办公室</a><a href="#s2">我下早了的结论</a></nav>
+    <div class="post-content">
+<p>2023 年 1 月底春节刚过，瑞银那份说 ChatGPT 月活突破 1 亿的报告在手机屏上刷了一整天。那天下午我正坐在省内一个县疾控二楼的办公室里，陪业务员核一张库存和接种量的对账表。</p>
+<p>手机屏幕里，大家都在算它只用了 2 个月就攒够 1 亿用户，比海外短视频软件用了 9 个月还快。屋里暖气不太足，我俩缩着脖子盯着一台老台式机，半天没挪窝。</p>
+<h2 id="s1">断外网的办公室</h2>
+<p>这台电脑连的是政务专网，物理断开外网，连插个 U 盘拷贝模板都要按规矩登记。屏幕上并排开着 4 张从系统里导出来的表格，我和县里的业务员正围着两个列名来回较劲。</p>
+<p>一张表里叫「实种剂次」，另一张报表里叫「库存折算支数」。省平台、流通冷链和地方自建台账历史形成的时间不一样，同样叫库存或者接种数，有的把在途未入库算了进去，有的按扫码核销时点切分。</p>
+<p>碰到多人份包装的疫苗，开一瓶打三个人还是打四个人，损耗怎么算进分母里，两张表的括号备注写得不一样，导出来的数怎么都对不上账。业务员一边接乡镇卫生院催报表的座机电话，一边拿计算器重新按，连桌上的热茶凉透了都没顾上喝。</p>
+<p>光是为了把这两个表头背后的计算口径统一成一句谁看了都不歧义的话，我们俩来回核了 3 遍原始填报说明，耗掉整整两个半小时。</p>
+<figure class="fig">
+  <div class="fig-headers">
+    <div><b>实种剂次</b><span>按扫码核销时点切分</span></div>
+    <i>≠</i>
+    <div><b>库存折算支数</b><span>把在途未入库也算进去</span></div>
+  </div>
+  <p class="fig-foot">多人份包装开一瓶打几人、损耗怎么进分母，两张表的备注也不一样 · 核 3 遍填报说明，用了 2.5 小时</p>
+  <figcaption>示意图：同样叫「接种数 / 库存」，背后是两套口径。</figcaption>
+</figure>
+<p>那天上午我还顺道去了旁边一家接种门诊，站在屋里拿手机秒表和横格本，一笔笔记了从家长排号登记、护士起身去冰箱翻找批号、扫码核对、接种到留观区坐满 30 分钟五个环节的真实耗时。护士忙得连口水都喝不上，冰箱门一上午开了几十回，满屋子都是铁皮冰箱、纸质盘点单和专网网线，根本没人有空抬头看手机里什么模型又破亿了。</p>
+<h2 id="s2">我下早了的结论</h2>
+<p>傍晚坐高铁回长沙，车厢里安静下来，我重新把手机里那篇破亿报道翻了一遍。看着文章里畅想它要重塑各行各业，我心里冒出一个特别笃定的念头。</p>
+<p>我觉得这东西属于写方案、做翻译、搞互联网自媒体的人。我们干免疫规划信息化，整天泡在断外网的疾控机房和吵吵闹闹的接种门诊里，死磕的是报表列名、多人份损耗、冷链温区和签字留痕，五年之内跟公网上的聊天框沾不上边。</p>
+<p>我后来才明白，我那天在高铁上把结论下早了。</p>
+<p>我犯的错，是把 AI 能力等同成了手机里那个需要连外网的聊天网页。机房今天连不上外网是事实，可那天下午耗掉我们两个半小时的那件事，怎么把业务员嘴里的日常问法准确对应到后台死板的报表表头和计算口径上，恰恰是两年后我做智能体时花力气最大的一块硬骨头。</p>
+<p>如果你也在做行业软件，想判断一项新技术离自己的饭碗远不远，别光看客户机房今天能不能连外网。先蹲在办公室里算一算，业务员每天有多少时间耗在「把人话翻译成表头条件」上。</p>
+<p>那天高铁进长沙南站的时候天已经黑透了。我收起手机，心里还盘算着明天把上午在门诊记的动线耗时表整理出来发给总部产品同事。</p>
+    </div>
+    <nav class="post-pager" aria-label="上一篇 / 下一篇"><a class="prev" href="02-returned-notice-draft.html"><span>← 上一篇</span><b>一份被基层退回的通知草稿，治好了我的偷懒念头</b></a><a class="next" href="04-new-bing-wrong-numbers.html"><span>下一篇 →</span><b>新 Bing 当众报错账，连上搜索也救不了瞎编</b></a></nav>
+  </article>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year">2026</span> 高焱</span>
+  <a class="muted" href="../index.html">返回首页 →</a>
+</footer>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<script src="../assets/main.js"></script>
+</body>
+</html>

@@ -20,14 +20,6 @@
   var PALETTE = ["#FF4A12", "#FF5A1F", "#FF6B2C", "#FF8A3D", "#FFB06A", "#FFD9B5", "#FFF3E6"];
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* 87 家医院的点阵，前 3 家是首发试点 */
-  var dotsBox = document.getElementById("hospitalDots");
-  if (dotsBox) {
-    var html = "";
-    for (var k = 0; k < 87; k++) html += '<i' + (k < 3 ? ' class="seed"' : "") + "></i>";
-    dotsBox.innerHTML = html;
-  }
-
   var data = cards.map(function (c) {
     return {
       label: c.getAttribute("data-label"), sub: c.getAttribute("data-sub"),

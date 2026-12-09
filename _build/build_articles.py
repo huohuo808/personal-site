@@ -12,12 +12,22 @@ import shutil
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from visuals import COVERS, INSERT_AFTER, REDRAWN  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "articles"
 
 # 发布到网站的文章编号。改好一篇后把编号加进来，重新运行脚本即可。
-# 目前只发布与简历不冲突的篇目（时间线、在职单位、CRV 数据都对得上）。
-PUBLISH = {"01", "02", "04", "05", "09", "11", "12", "13", "14", "15"}
+# 只发布与简历（2026.12 版 PDF）不冲突的篇目：
+#   2023.12 起已在瑞幸，2024 年仍写驻场门诊的 10–15 篇暂不发布；
+#   06、07、08 的 CRV 数据（节省约 60%、盘点 30→5 分钟）与简历口径不一致，暂不发布。
+PUBLISH = {"01", "02", "03", "04", "05", "09"}
+
+# 发布时对原稿做的最小修订（只改与简历冲突的事实），原稿文件不动
+FIXES = {
+    "05": [("2018 年 9 月刚入职公司时", "2017 年底刚入职公司时")],
+}
 
 # 是否保留自绘示意图（目前 15 张图右侧被截断，先不放；新闻配图保留）
 KEEP_DIAGRAMS = False
@@ -49,8 +59,12 @@ def parse_index(text):
     return title, stages
 
 
-def md_to_html(text):
+def md_to_html(text, no=""):
     """只覆盖专栏用到的语法：# 标题、## 小标题、图片、斜体图注、段落。"""
+    for a, b in FIXES.get(no, []):
+        assert a in text, f"No.{no} 找不到要修订的原文：{a}"
+        text = text.replace(a, b)
+    inserts = list(INSERT_AFTER.get(no, []))
     lines = text.splitlines()
     body, h2s, lead = [], [], None
     i = 0
@@ -59,6 +73,10 @@ def md_to_html(text):
         if not line or line.startswith("# "):
             continue
         m = re.match(r"^!\[(.*?)\]\((.+?)\)$", line)
+        if m and Path(m.group(2)).name in REDRAWN:
+            body.append(("raw", REDRAWN[Path(m.group(2)).name]))
+            body.append(("skip",))
+            continue
         if m:
             if not KEEP_DIAGRAMS and not Path(m.group(2)).name.startswith("news-"):
                 body.append(("skip",))
@@ -80,11 +98,21 @@ def md_to_html(text):
         if lead is None:
             lead = line
         body.append(("p", line))
+        for k, (start, fig) in enumerate(inserts):
+            if line.startswith(start):
+                body.append(("raw", fig))
+                inserts.pop(k)
+                break
+    assert not inserts, f"No.{no} 有示意图没找到插入位置：{[a for a, _ in inserts]}"
 
     out = []
     for item in body:
         if item[0] == "p":
             out.append(f"<p>{html.escape(item[1])}</p>")
+        elif item[0] == "raw":
+            out.append(item[1])
+        elif item[0] == "skip":
+            continue
         elif item[0] == "h2":
             out.append(f'<h2 id="{item[1]}">{html.escape(item[2])}</h2>')
         else:
@@ -181,10 +209,12 @@ def build(src):
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "images").mkdir(parents=True)
+    for no in PUBLISH:
+        (OUT / "images" / f"cover-{no}.svg").write_text(COVERS[no](), "utf-8")
 
     # ---------- 单篇文章 ----------
     for idx, p in enumerate(posts):
-        body_html, h2s, lead = md_to_html((src / p["src"]).read_text("utf-8"))
+        body_html, h2s, lead = md_to_html((src / p["src"]).read_text("utf-8"), p["no"])
         for m in re.finditer(r'src="images/([^"]+)"', body_html):
             shutil.copy2(src / "images" / m.group(1), OUT / "images" / m.group(1))
         prev_p = posts[idx - 1] if idx > 0 else None
@@ -211,6 +241,7 @@ def build(src):
         <span>{p["words"]} 字 · 约 {read_min(p["words"])} 分钟</span>
       </p>
     </header>
+    <img class="post-cover" src="images/cover-{p["no"]}.svg" alt="" width="1200" height="525" decoding="async">
     {toc}
     <div class="post-content">
 {body_html}
@@ -235,6 +266,7 @@ def build(src):
     for n, s in enumerate(stages):
         items = "".join(
             f'''<a class="post-item" href="{p["slug"]}.html" data-genre="{html.escape(p["genre"])}">
+          <img class="post-thumb" src="images/cover-{p["no"]}.svg" alt="" loading="lazy" decoding="async">
           <span class="post-date">{p["date"]}</span>
           <span class="post-body"><h3><em>{p["no"]}</em>{html.escape(p["title"])}</h3>
           <p>{html.escape(p["genre"])} · {p["words"]} 字</p></span>
